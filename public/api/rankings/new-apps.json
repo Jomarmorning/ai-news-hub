@@ -1,5 +1,77 @@
 [
   {
+    "name": "AION Analytics (India)",
+    "description": "Veritas: Pre-Market Range and Directional Lean",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/2e6a47a4-786f-4163-b58a-d42c72443f5f.svg?auto=format",
+    "downloads": 643757,
+    "trend": 17,
+    "releasedAt": "2026-11-28T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/ZRWAVKMY5NP6RT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "AI Answer Check - $99",
+    "description": "AI Answer Check",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/92d8758b-c0b3-41a5-84eb-d002b5c1a549.png?auto=format",
+    "downloads": 844967,
+    "trend": 62,
+    "releasedAt": "2026-11-28T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/FLJXZDVFJBIOP6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "AI Clothes Changer",
+    "description": "Turn flat lay product photos into on-model images",
+    "category": "AI绘画",
+    "icon": "https://ph-files.imgix.net/61718134-478d-4f8b-b1f2-f1eecd68b54e.svg?auto=format",
+    "downloads": 599942,
+    "trend": 79,
+    "releasedAt": "2026-11-28T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/KJ3CR3BTBBIUZ7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "RetainIQ",
+    "description": "Know which customers need attention, why & what to do next",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/launch-image-uploads/c228a406-cf5f-4835-a1de-195d4c757a93/d28b2a80b94b005de293de433b93fce638b52f2c2cd1e36d2755d25a0c42cfbd.png?auto=format",
+    "downloads": 545980,
+    "trend": 96,
+    "releasedAt": "2026-11-28T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/4EFEO3FCBSLOOW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "gutcheck",
+    "description": "Check your gut against the internet, inside Claude Code",
+    "category": "开发工具",
+    "icon": "https://ph-files.imgix.net/launch-image-uploads/536d7195-d982-4990-af9b-c1eaa77cd303/cda2f0bdbdf842360f9e74465bb3326d7bfcc743436ff16b481a81bb9453b421.png?auto=format",
+    "downloads": 409428,
+    "trend": 19,
+    "releasedAt": "2026-11-28T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/Q5BHY7BWJBM5AX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "airoom",
+    "description": "An open-source control room for your Claude Code agents",
+    "category": "开发工具",
+    "icon": "https://ph-files.imgix.net/dcc1f9ea-f827-4bc7-bbd4-153ab48a08b9.gif?auto=format",
+    "downloads": 244438,
+    "trend": 84,
+    "releasedAt": "2026-11-28T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/ASUVJX6QD7F2DL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
     "name": "Eagerness",
     "description": "Private AI for conversations and writing, on your Mac",
     "category": "AI对话",
@@ -46,77 +118,5 @@
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/LOZUKDDJBEWFV5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Hub",
-    "description": "Run 100 Claude Code or Codex sessions like 5",
-    "category": "开发工具",
-    "icon": "https://ph-files.imgix.net/bb93b891-9106-4e73-a7f5-3b6c3d67a5b3.png?auto=format",
-    "downloads": 249563,
-    "trend": 77,
-    "releasedAt": "2026-11-26T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/SKCIVKZDKR5QGT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Chunkify",
-    "description": "Video Streaming API for Developers & AI Agents",
-    "category": "AI视频",
-    "icon": "https://ph-files.imgix.net/17978b7d-db6c-4095-ab08-8b5d09e70056.png?auto=format",
-    "downloads": 1059538,
-    "trend": 13,
-    "releasedAt": "2026-11-26T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/I3FWCE2D3JTFD2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Claude-Mem Cloud Sync",
-    "description": "Switch devices. Keep your AI agents' memory.",
-    "category": "开发工具",
-    "icon": "https://ph-files.imgix.net/0e8eeb50-ec4d-4579-967b-dfb68291bd16.png?auto=format",
-    "downloads": 946431,
-    "trend": 43,
-    "releasedAt": "2026-11-26T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/BO7K5HXYU3KZF4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "ResumePilot AI",
-    "description": "AI Resume, find jobs and prepare for interviews with AI",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/3966879d-3016-48f3-876b-4e14f7acc98f.x-icon?auto=format",
-    "downloads": 262493,
-    "trend": 48,
-    "releasedAt": "2026-11-26T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/MY7URV7SVONOEA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "ClimeqAI Autonomous Sustainability OS",
-    "description": "Autonomous sustainability, supply chain & carbon OS",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/launch-image-uploads/8402dbb6-e0fa-4a03-a3f9-0f2e69238246/52e93319f52b2837f396273c6c62490f2114ee29157bf10570d7c1054160b903.png?auto=format",
-    "downloads": 682111,
-    "trend": 37,
-    "releasedAt": "2026-11-26T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/FUWNHMCXZXCILC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "ChartPT",
-    "description": "AI chart analysis you can check: entry, target, stop",
-    "category": "AI绘画",
-    "icon": "https://ph-files.imgix.net/f6672330-b9dd-4b87-a6ee-90b7975ec117.png?auto=format",
-    "downloads": 587147,
-    "trend": 83,
-    "releasedAt": "2026-11-26T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/OLWZAMAHBV5LHB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   }
 ]
