@@ -1,5 +1,53 @@
 [
   {
+    "name": "Interview Spotter",
+    "description": "Four AI apps for your job search, no subscriptions",
+    "category": "AI搜索",
+    "icon": "https://ph-files.imgix.net/30f2cb94-670b-40ff-9e34-4d04eee8094b.svg?auto=format",
+    "downloads": 756156,
+    "trend": 62,
+    "releasedAt": "2026-11-29T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/VTBTXCB6Z4MSZH?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "voiceaiagents.io",
+    "description": "Compare voice AI agents, with prices checked at the source",
+    "category": "AI音频",
+    "icon": "https://ph-files.imgix.net/3a8e4151-6ab1-454e-9d81-5b465f0c0e5d.png?auto=format",
+    "downloads": 976570,
+    "trend": 85,
+    "releasedAt": "2026-11-29T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/TUVJDLYLFS2NM6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "VideoContent",
+    "description": "AI short videos and social posts for creators and businesses",
+    "category": "AI视频",
+    "icon": "https://ph-files.imgix.net/launch-image-uploads/5052abea-dc01-4472-b103-a1222a03bb82/ef75a265c7efcc681a50fc4fbe848727522b2d608216d97bb6e474513dd789f8.jpeg?auto=format",
+    "downloads": 988161,
+    "trend": 57,
+    "releasedAt": "2026-11-29T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/X3I6R5XOSS6Y7U?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Muse",
+    "description": "A personal AI agent that gets your work done for you",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/b8d0b0ff-20d0-4d40-9365-765cffb46a0e.png?auto=format",
+    "downloads": 130950,
+    "trend": 19,
+    "releasedAt": "2026-11-29T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/ZTNZYTPO3PQOSY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
     "name": "AION Analytics (India)",
     "description": "Veritas: Pre-Market Range and Directional Lean",
     "category": "AI对话",
@@ -70,53 +118,5 @@
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/ZSU753JB6JHU5O?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "SoMockup",
-    "description": "Turn your UI image mock-up into real HTML",
-    "category": "AI绘画",
-    "icon": "https://ph-files.imgix.net/68446c31-d7ad-42a7-b3f4-f315df7f9b83.png?auto=format",
-    "downloads": 980240,
-    "trend": 14,
-    "releasedAt": "2026-11-28T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/PPH77UYBXZINAX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "AI Clothes Changer",
-    "description": "Turn flat lay product photos into on-model images",
-    "category": "AI绘画",
-    "icon": "https://ph-files.imgix.net/61718134-478d-4f8b-b1f2-f1eecd68b54e.svg?auto=format",
-    "downloads": 599942,
-    "trend": 79,
-    "releasedAt": "2026-11-28T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/KJ3CR3BTBBIUZ7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "RetainIQ",
-    "description": "Know which customers need attention, why & what to do next",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/launch-image-uploads/c228a406-cf5f-4835-a1de-195d4c757a93/d28b2a80b94b005de293de433b93fce638b52f2c2cd1e36d2755d25a0c42cfbd.png?auto=format",
-    "downloads": 545980,
-    "trend": 96,
-    "releasedAt": "2026-11-28T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/4EFEO3FCBSLOOW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "gutcheck",
-    "description": "Check your gut against the internet, inside Claude Code",
-    "category": "开发工具",
-    "icon": "https://ph-files.imgix.net/launch-image-uploads/536d7195-d982-4990-af9b-c1eaa77cd303/cda2f0bdbdf842360f9e74465bb3326d7bfcc743436ff16b481a81bb9453b421.png?auto=format",
-    "downloads": 409428,
-    "trend": 19,
-    "releasedAt": "2026-11-28T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/Q5BHY7BWJBM5AX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   }
 ]
