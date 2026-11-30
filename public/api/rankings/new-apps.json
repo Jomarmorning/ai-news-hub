@@ -1,5 +1,53 @@
 [
   {
+    "name": "Ape Engager",
+    "description": "X engagement assistant and Chrome extension",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/d64caaec-99da-41f0-a324-103944097f2f.png?auto=format",
+    "downloads": 515754,
+    "trend": 34,
+    "releasedAt": "2026-11-29T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/C6VDFVDN7VFZIV?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Volamme Chatskanking imprint registry",
+    "description": "Register spoken ai imprint,use with multiplanetary tt robot",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/29d0bc19-17d1-446f-8165-28948dff7475.png?auto=format",
+    "downloads": 224663,
+    "trend": 40,
+    "releasedAt": "2026-11-29T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/QDRR6P43ZO3GS3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Argos",
+    "description": "AI agent that does your work, even with the laptop closed",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/952713ce-0f55-441f-9560-5a31e08e316c.png?auto=format",
+    "downloads": 121755,
+    "trend": 60,
+    "releasedAt": "2026-11-29T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/YCIY2QLMVKVAEE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "ClipStudio.me",
+    "description": "Free AI shorts, video editing and media tools",
+    "category": "AI视频",
+    "icon": "https://ph-files.imgix.net/03df255d-4496-42be-9e3d-55a72cab9e9a.png?auto=format",
+    "downloads": 971616,
+    "trend": 59,
+    "releasedAt": "2026-11-29T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/J3H72NNV7VYQKW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
     "name": "Interview Spotter",
     "description": "Four AI apps for your job search, no subscriptions",
     "category": "AI搜索",
@@ -70,53 +118,5 @@
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/FLJXZDVFJBIOP6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "TinyModels - Offline AI Agent",
-    "description": "Run AI models directly on your Android. No cloud, no account",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/dc96fa8a-296e-4752-abad-6dffa7639e1e.png?auto=format",
-    "downloads": 884069,
-    "trend": 78,
-    "releasedAt": "2026-11-28T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/45EQZCFMBGIJ42?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Mom Verse Daily",
-    "description": "parenting tips,and family activities delivered to your inbox",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/c529d3f7-ee27-49cd-90e9-1a1e16f9f4fd.png?auto=format",
-    "downloads": 674136,
-    "trend": 108,
-    "releasedAt": "2026-11-28T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/EG46EE7K55Y6XN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "OfficeBats",
-    "description": "The online AI office suite, eleven apps for one price",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/27ce3ec6-8c10-46ac-8cd6-823038fda8a3.svg?auto=format",
-    "downloads": 654648,
-    "trend": 13,
-    "releasedAt": "2026-11-28T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/HOUR6QLZVOFCCE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "GEO 360",
-    "description": "Khi khách hỏi AI, hãy để AI nhắc tên bạn.",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/3a637c04-e79c-433d-94ec-41a73827f5d0.svg?auto=format",
-    "downloads": 448672,
-    "trend": 30,
-    "releasedAt": "2026-11-28T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/ZSU753JB6JHU5O?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   }
 ]
