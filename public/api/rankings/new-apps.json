@@ -1,5 +1,77 @@
 [
   {
+    "name": "Paisa Tracker",
+    "description": "Track spending, bills and loans from your bank",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/6208dca0-51c9-44e8-ac3f-7d894b5b5912.png?auto=format",
+    "downloads": 859482,
+    "trend": 82,
+    "releasedAt": "2026-12-03T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/KIYQORMMVLDCKA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "The Blinds Source",
+    "description": "Shop custom blinds, shades, curtains, drapes",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/daddd774-7888-490a-b87f-c193ef6daa38.png?auto=format",
+    "downloads": 341571,
+    "trend": 106,
+    "releasedAt": "2026-12-03T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/BSBEL7ANISF5FF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "UNEX AI",
+    "description": "Smart GST Accounting, Billing, Khata & Inventory",
+    "category": "AI绘画",
+    "icon": "https://ph-files.imgix.net/d9875a73-f788-4679-a340-69d344bdc774.png?auto=format",
+    "downloads": 977714,
+    "trend": 90,
+    "releasedAt": "2026-12-03T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/OBZOOUON7X5VDC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Plus0",
+    "description": "AI Telephony for your Business",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/b150c8df-0666-4c55-98e9-7a9678c3e09a.png?auto=format",
+    "downloads": 279390,
+    "trend": 54,
+    "releasedAt": "2026-12-03T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/ZVRHTRYFQYHUOS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Fullscan",
+    "description": "India's 1st AI-Based BGV Company with Expert Team",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/f17859c9-2568-4a0d-ab01-114677c9798a.png?auto=format",
+    "downloads": 577574,
+    "trend": 105,
+    "releasedAt": "2026-12-03T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/T4FI63UZL6ZJCR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Abacus Kids - Mental Math",
+    "description": "Soroban, Brain Games & Math Activities",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/2f4e3253-ac0b-4a96-9260-2e6adcd79cca.png?auto=format",
+    "downloads": 1072105,
+    "trend": 101,
+    "releasedAt": "2026-12-03T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/GKREIVQ6AOXIW3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
     "name": "GWork",
     "description": "A safe way to bring AI to employees where they already work",
     "category": "AI对话",
@@ -46,77 +118,5 @@
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/PKMBMJMNOY4BAO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "RED GPT",
-    "description": "Text to photo, photo to video — uncensored, in Telegram",
-    "category": "AI视频",
-    "icon": "https://ph-files.imgix.net/365029a5-2ed3-43dc-a2d9-a51179eadcd1.png?auto=format",
-    "downloads": 160491,
-    "trend": 72,
-    "releasedAt": "2026-12-02T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/BEYDKZW2HQKOJJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Tailwing",
-    "description": "The most private AI note-taker, free and on your Mac",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/8834b98b-7400-476f-adc6-d5e708bf90b6.png?auto=format",
-    "downloads": 102130,
-    "trend": 42,
-    "releasedAt": "2026-12-02T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/VHW3DZC62OGQIQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Phanera",
-    "description": "Open-source AI personas that usability test your website",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/launch-image-uploads/8cd560a0-8da0-4f68-b502-7f74838a18c8/1c311543dea005d26582aae74b77fa8fad5559ca7bf3b012c06524786daef198.png?auto=format",
-    "downloads": 798548,
-    "trend": 46,
-    "releasedAt": "2026-12-02T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/JFHHGS3DFVDB55?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "MT Forms Sheets Alerts : Condi. & Sched.",
-    "description": "Automate Google Forms & Sheets emails on your terms",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/017a1637-a9d7-4600-b266-15650354e39d.png?auto=format",
-    "downloads": 198359,
-    "trend": 106,
-    "releasedAt": "2026-12-02T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/CDTGAD6NCCFLCD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "AIQuizBuilder",
-    "description": "AI Quiz Generator",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/c215843e-73d2-486e-b70d-5f4cbcd559a6.svg?auto=format",
-    "downloads": 165703,
-    "trend": 99,
-    "releasedAt": "2026-12-02T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/TVYDMY2ZQYBM3Q?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "PetPal: Pet Simulator",
-    "description": "Adopt, care, chat, and play with your virtual pets",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/68dc5ed2-42a6-4026-800b-277c5aa2f6ec.png?auto=format",
-    "downloads": 1049295,
-    "trend": 46,
-    "releasedAt": "2026-12-02T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/5RZ5ECL7IXYHUH?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   }
 ]
