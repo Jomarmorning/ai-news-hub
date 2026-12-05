@@ -1,5 +1,53 @@
 [
   {
+    "name": "Best Humanizer",
+    "description": "Compare AI humanizers and free usage limits",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/3eb97fc5-4177-4be7-b47a-8b2590a96b78.svg?auto=format",
+    "downloads": 497488,
+    "trend": 72,
+    "releasedAt": "2026-12-05T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/VHXIS46WDHMSBW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Toat",
+    "description": "AI assistant with its own phone, so you can put yours down",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/04c24918-3340-4f66-8dec-c94c76d915d7.png?auto=format",
+    "downloads": 387575,
+    "trend": 32,
+    "releasedAt": "2026-12-05T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/U3YGJSTBRX64WO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Notion Notetaker",
+    "description": "Meeting memory for you, your team and your AI agents",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/8f957b7a-18b9-4d2f-96d0-80e0cd375b08.svg?auto=format",
+    "downloads": 438448,
+    "trend": 66,
+    "releasedAt": "2026-12-05T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/UHQX5UYYTPB4RD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "InviteMeOut",
+    "description": "Free animated invitations with RSVP and an AI helper",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/52c6f998-07ec-43b5-8350-c222204c97df.png?auto=format",
+    "downloads": 848247,
+    "trend": 41,
+    "releasedAt": "2026-12-05T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/R2FMECT7DGEQU6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
     "name": "AdPeekr MCP for Claude & ChatGPT",
     "description": "Hey Claude, analyze my competitors' ads",
     "category": "AI对话",
@@ -70,53 +118,5 @@
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/ODY6KSXGKDPTOZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "SEO MCP by Builders HQ",
-    "description": "Real keyword volume and GSC data inside Claude and ChatGPT",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/01c5144d-9de2-4550-aeeb-d48d1795584f.png?auto=format",
-    "downloads": 415300,
-    "trend": 94,
-    "releasedAt": "2026-12-04T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/UPAVTOUX7GNRTU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "AURORA",
-    "description": "An instrument you play with your voice",
-    "category": "AI音频",
-    "icon": "https://ph-files.imgix.net/ef1e0e51-2d9c-417d-a72e-e24157644593.jpeg?auto=format",
-    "downloads": 1038692,
-    "trend": 73,
-    "releasedAt": "2026-12-04T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/MEKLO3G4AGONWW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "NokoType",
-    "description": "Stop repeating your typing mistakes. Train them away.",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/a60b359a-b5b0-4107-89af-0637a4a70a44.png?auto=format",
-    "downloads": 855486,
-    "trend": 52,
-    "releasedAt": "2026-12-04T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/HI4NXLADEWSK6B?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Paisa Tracker",
-    "description": "Track spending, bills and loans from your bank",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/6208dca0-51c9-44e8-ac3f-7d894b5b5912.png?auto=format",
-    "downloads": 859482,
-    "trend": 82,
-    "releasedAt": "2026-12-03T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/KIYQORMMVLDCKA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   }
 ]
