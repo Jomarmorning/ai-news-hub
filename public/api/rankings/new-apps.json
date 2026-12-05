@@ -4,12 +4,24 @@
     "description": "Hey Claude, analyze my competitors' ads",
     "category": "AI对话",
     "icon": "https://ph-files.imgix.net/3bb776e6-a22a-4ff0-bb9c-64daa255f496.png?auto=format",
-    "downloads": 186742,
-    "trend": 64,
+    "downloads": 946295,
+    "trend": 32,
     "releasedAt": "2026-12-04T08:01:00Z",
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/NZNSBBHKD3VCWP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Renderit.now",
+    "description": "Make your React, Vue & Svelte apps visible to Google and AI",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/e266ba4a-2338-4b13-bef1-5c3f7511d343.png?auto=format",
+    "downloads": 753704,
+    "trend": 86,
+    "releasedAt": "2026-12-04T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/MHARPI7QVQBBLJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   },
   {
     "name": "TokenGift",
@@ -106,17 +118,5 @@
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/KIYQORMMVLDCKA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "The Blinds Source",
-    "description": "Shop custom blinds, shades, curtains, drapes",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/daddd774-7888-490a-b87f-c193ef6daa38.png?auto=format",
-    "downloads": 341571,
-    "trend": 106,
-    "releasedAt": "2026-12-03T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/BSBEL7ANISF5FF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   }
 ]
