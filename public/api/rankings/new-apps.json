@@ -1,5 +1,41 @@
 [
   {
+    "name": "FlowPilot AI",
+    "description": "AI chat for WooCommerce that answers from your live stock",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/3cbb9758-07b0-400b-84d3-a9a0549865bb.png?auto=format",
+    "downloads": 666992,
+    "trend": 96,
+    "releasedAt": "2026-12-05T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/YOOWHUM4L4S6HQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Panther Action Guard PACK VS Code+Chrome",
+    "description": "AI tried to buy, email & delete. Panther stopped it all",
+    "category": "开发工具",
+    "icon": "https://ph-files.imgix.net/6002fd50-9887-4411-9771-01e7fe55bd91.png?auto=format",
+    "downloads": 432301,
+    "trend": 62,
+    "releasedAt": "2026-12-05T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/C3GDI3ZWAFDVS4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Toat",
+    "description": "AI assistant with its own phone, so you can put yours down",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/04c24918-3340-4f66-8dec-c94c76d915d7.png?auto=format",
+    "downloads": 526475,
+    "trend": 23,
+    "releasedAt": "2026-12-05T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/U3YGJSTBRX64WO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
     "name": "Best Humanizer",
     "description": "Compare AI humanizers and free usage limits",
     "category": "AI对话",
@@ -10,18 +46,6 @@
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/VHXIS46WDHMSBW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Toat",
-    "description": "AI assistant with its own phone, so you can put yours down",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/04c24918-3340-4f66-8dec-c94c76d915d7.png?auto=format",
-    "downloads": 387575,
-    "trend": 32,
-    "releasedAt": "2026-12-05T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/U3YGJSTBRX64WO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   },
   {
     "name": "Notion Notetaker",
@@ -94,29 +118,5 @@
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/CS37YK6UJ35ITK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Vero",
-    "description": "Get paid to record your coding, CAD and editing work",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/12b4ebee-d58e-4694-a598-b31e39e20256.svg?auto=format",
-    "downloads": 289310,
-    "trend": 43,
-    "releasedAt": "2026-12-04T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/TSLSGFRFQPGGVY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Core Loop",
-    "description": "Purpose-built AI tools for India, checked by a second AI",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/7bd6bd85-9128-459f-b5cb-4c1e080f0a2f.png?auto=format",
-    "downloads": 969418,
-    "trend": 71,
-    "releasedAt": "2026-12-04T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/ODY6KSXGKDPTOZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   }
 ]
