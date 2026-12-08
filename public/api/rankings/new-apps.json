@@ -1,5 +1,65 @@
 [
   {
+    "name": "Nova Motion",
+    "description": "AI video templates from 1–2 photos — no subscription",
+    "category": "AI视频",
+    "icon": "https://ph-files.imgix.net/82806646-c790-468b-8530-b177a5cbe797.jpeg?auto=format",
+    "downloads": 175010,
+    "trend": 96,
+    "releasedAt": "2026-12-07T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/JWQKGTNKR34P3A?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "SnapToDown",
+    "description": "Download Snapchat videos, Stories and Spotlight clips free",
+    "category": "AI视频",
+    "icon": "https://ph-files.imgix.net/d1297a92-b1f6-44f9-ac66-c5d49e56921b.png?auto=format",
+    "downloads": 711876,
+    "trend": 39,
+    "releasedAt": "2026-12-07T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/V476BWFBF55DDY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Claude API",
+    "description": "Fast, reliable Claude API with flexible billing & no KYC",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/a1cac5b5-97fe-4271-a7a3-3eb3c56acc79.x-icon?auto=format",
+    "downloads": 652408,
+    "trend": 86,
+    "releasedAt": "2026-12-07T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/SXNWW7UQDWGS2P?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Twozo CRM",
+    "description": "Powerful AI CRM Software for Sales & Growth",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/0c8d5c2a-2afb-4d0b-8810-f30e80cdcf1f.x-icon?auto=format",
+    "downloads": 181090,
+    "trend": 92,
+    "releasedAt": "2026-12-07T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/YKKPSTELA4ZXG3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "FreeAIEdits",
+    "description": "Free PDF & image tools that never upload your files",
+    "category": "AI绘画",
+    "icon": "https://ph-files.imgix.net/139961c9-3afe-4e00-93a7-a2bb14aabe9e.svg?auto=format",
+    "downloads": 829763,
+    "trend": 65,
+    "releasedAt": "2026-12-07T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/XZRT74BVWKDDDZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
     "name": "SongRush AI",
     "description": "AI Song Generator for Viral Songs & Music",
     "category": "AI音频",
@@ -58,65 +118,5 @@
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/K5ZEWTUQD2OGMG?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "SentFinder",
-    "description": "one crew for AI agents on every computer",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/964b6e73-8f04-4047-bda4-aa86c5e9e418.png?auto=format",
-    "downloads": 135229,
-    "trend": 92,
-    "releasedAt": "2026-12-06T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/IDFPSRFOKH743G?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Nomo Trade",
-    "description": "No more panic trading — daily AI US stock picks for iPhone",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/79f4c431-a2a8-4799-af9b-e3188f859f29.jpeg?auto=format",
-    "downloads": 249784,
-    "trend": 27,
-    "releasedAt": "2026-12-06T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/W5OGIAYTZKDGBQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "FlowPilot AI",
-    "description": "AI chat for WooCommerce that answers from your live stock",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/3cbb9758-07b0-400b-84d3-a9a0549865bb.png?auto=format",
-    "downloads": 666992,
-    "trend": 96,
-    "releasedAt": "2026-12-05T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/YOOWHUM4L4S6HQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Panther Action Guard PACK VS Code+Chrome",
-    "description": "AI tried to buy, email & delete. Panther stopped it all",
-    "category": "开发工具",
-    "icon": "https://ph-files.imgix.net/6002fd50-9887-4411-9771-01e7fe55bd91.png?auto=format",
-    "downloads": 432301,
-    "trend": 62,
-    "releasedAt": "2026-12-05T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/C3GDI3ZWAFDVS4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Toat",
-    "description": "AI assistant with its own phone, so you can put yours down",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/04c24918-3340-4f66-8dec-c94c76d915d7.png?auto=format",
-    "downloads": 526475,
-    "trend": 23,
-    "releasedAt": "2026-12-05T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/U3YGJSTBRX64WO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   }
 ]
