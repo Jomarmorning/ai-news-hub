@@ -1,5 +1,77 @@
 [
   {
+    "name": "Katyaayani Astro & Purohit",
+    "description": "Daily Panchang, Muhurat, Kundali & Vedic Remedies",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/9cf8b681-9104-476c-9e75-4f635c688776.jpeg?auto=format",
+    "downloads": 906607,
+    "trend": 56,
+    "releasedAt": "2026-12-09T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/2JTS4MZ435XSOU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Dilip Dey - Shunya Meditation",
+    "description": "From Ash to Shunya - 5 Min AI Meditation from Assam, India",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/aaa5666c-e277-4042-86cb-b024be0ad2f8.jpeg?auto=format",
+    "downloads": 377692,
+    "trend": 93,
+    "releasedAt": "2026-12-09T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/B2KKOV2VNJ7SE5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Ruminai",
+    "description": "Grow your control through self-awareness",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/6924cffa-9d8f-4e38-acc6-7cccb375bf4d.png?auto=format",
+    "downloads": 107651,
+    "trend": 20,
+    "releasedAt": "2026-12-09T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/HOVGEILWM56SYO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Stilltab",
+    "description": "A calm new tab for Chrome: focus timer, rain, your tabs",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/e4d8f30d-3dc2-45fd-a4e5-4fcc7abab849.png?auto=format",
+    "downloads": 702470,
+    "trend": 16,
+    "releasedAt": "2026-12-09T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/ZDHKFDZYQEEEI4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "NFL Simulator",
+    "description": "AI-powered NFL playoff and game matchup simulator",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/89247d0d-e9ac-42ed-a4c7-8caf25863451.png?auto=format",
+    "downloads": 428718,
+    "trend": 40,
+    "releasedAt": "2026-12-09T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/VMZ4YJLCWK3Y5J?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "MailBrain",
+    "description": "AI-powered email analysis with local processing",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/9c1bfe3e-05fd-402b-b94b-ec6d91a0d344.png?auto=format",
+    "downloads": 837603,
+    "trend": 34,
+    "releasedAt": "2026-12-09T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/ZFTIG7QRZQ6CZT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
     "name": "I am J — AI Beyond Chat",
     "description": "Talk, see, learn, and explore the world with AI",
     "category": "AI对话",
@@ -46,77 +118,5 @@
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/Z5FX44I2KXUFWX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "RoleKen",
-    "description": "Tailored CVs & Interview Prep for UK Jobs",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/801e9a45-cd47-473f-97b0-b91f1605e794.png?auto=format",
-    "downloads": 237083,
-    "trend": 95,
-    "releasedAt": "2026-12-08T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/LWK4Z7G6BXQNOY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Tailr",
-    "description": "Signal-Led Prospecting CRM for outbound teams",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/f2495aaf-6114-4398-b230-d1674dfb3dce.png?auto=format",
-    "downloads": 723177,
-    "trend": 77,
-    "releasedAt": "2026-12-08T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/PMIXA5KGAICQMI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "SkuParity",
-    "description": "Read-only Shopify <head> HTML5 & Google Shopping QA",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/7dff9fc5-c249-44f3-b2d9-91b8abacf13c.jpeg?auto=format",
-    "downloads": 608376,
-    "trend": 93,
-    "releasedAt": "2026-12-08T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/QOHXVXPCN435EV?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Detent",
-    "description": "Approval screens and agent UI for AI products, on shadcn",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/launch-image-uploads/70c73d03-86b3-4540-8934-33c54def2a70/d754bdebb01706fe99d04071390089a1659214c6065df5618658d1c1ab28c9b1.gif?auto=format",
-    "downloads": 342090,
-    "trend": 39,
-    "releasedAt": "2026-12-08T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/IVZM2ZQ62TXPML?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Prompt Studio",
-    "description": "See what your AI agent is doing to your prompts",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/8ac039c0-6276-4ad7-beb2-9851195adaa2.png?auto=format",
-    "downloads": 777997,
-    "trend": 15,
-    "releasedAt": "2026-12-08T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/TC5M7BL6TCXRNM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "TAIBA Creations",
-    "description": "From Idea To Growth: Websites, Apps, AI, SEO & Ads",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/c488b875-f3dd-428f-b011-58c29c367c35.jpeg?auto=format",
-    "downloads": 451521,
-    "trend": 10,
-    "releasedAt": "2026-12-08T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/ODYKIBO25YHBKV?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   }
 ]
