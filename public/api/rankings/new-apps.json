@@ -1,5 +1,77 @@
 [
   {
+    "name": "ZetaChess",
+    "description": "A chess coach that trains you on your own mistakes",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/launch-image-uploads/97a68f0b-9dcc-4167-b69f-b117bbc92d52/d22b88440b8383d33fc11304a1d40919524c3e924c4b37f3e3e23759b676643b.png?auto=format",
+    "downloads": 413536,
+    "trend": 50,
+    "releasedAt": "2026-12-12T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/YTSJAFZARIJ6V2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "ACApp",
+    "description": "Never miss a subscription renewal or free trial again",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/4c625512-c68c-46e5-8728-ed1a6fcf128e.png?auto=format",
+    "downloads": 459681,
+    "trend": 22,
+    "releasedAt": "2026-12-12T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/EY2NI2IBL3AERL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Dr. Pedro Yelamo Vera",
+    "description": "Same-day online doctor in English for expats in Spain",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/5790897a-1cea-45bb-852f-12f94fb30049.png?auto=format",
+    "downloads": 582453,
+    "trend": 109,
+    "releasedAt": "2026-12-12T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/LTJR3MIQHXGVKS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Playcode",
+    "description": "UI is legacy. Build AI-native apps: chat and voice first.",
+    "category": "AI音频",
+    "icon": "https://ph-files.imgix.net/1ce3a845-74ba-4357-aeb9-e9221f0559fe.png?auto=format",
+    "downloads": 237375,
+    "trend": 27,
+    "releasedAt": "2026-12-12T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/YKNLGZOMNOEPAO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Savant",
+    "description": "20+ brain games, a daily fun fact, and weekly leagues",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/5dfa508d-83be-485c-ac16-b3651325ede2.x-icon?auto=format",
+    "downloads": 414190,
+    "trend": 10,
+    "releasedAt": "2026-12-12T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/VDEEMDUMBKHQNZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Dorise",
+    "description": "A calm AI companion that talks in English and Hindi",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/f30ddb9e-77b8-4a11-9bf9-bbe21e32c625.svg?auto=format",
+    "downloads": 310955,
+    "trend": 28,
+    "releasedAt": "2026-12-12T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/BE6CRT5LLRTEXG?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
     "name": "Jarvis",
     "description": "A personal AI agent for your phone and laptop",
     "category": "AI对话",
@@ -46,77 +118,5 @@
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/XT7UGBDROPPOQU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Variant Daily Unlimited",
-    "description": "Endless 7-round rare-answer Marvel trivia pixel arcade",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/217c2e05-2bbd-4061-8e72-13462222668c.svg?auto=format",
-    "downloads": 348731,
-    "trend": 100,
-    "releasedAt": "2026-12-11T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/37NHOAWMZZM6QA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Message board",
-    "description": "You can chat with anyone from anywhere",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/86db797a-0843-46d2-a9ac-64ab8e5435ed.png?auto=format",
-    "downloads": 256677,
-    "trend": 25,
-    "releasedAt": "2026-12-11T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/DRIPZD3BRLJFDK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Missed Call ROI Calculator",
-    "description": "Calculate lost voicemail revenue for service businesses",
-    "category": "AI音频",
-    "icon": "https://ph-files.imgix.net/9a897a38-be90-4acd-940f-5e6b0185b25e.png?auto=format",
-    "downloads": 1087912,
-    "trend": 71,
-    "releasedAt": "2026-12-11T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/A7JXZR3TTXQULS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "battle.training",
-    "description": "A combat arena where AI coding agents fight with tanks",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/6a9f376b-2368-4f64-a98a-f962320a8b1e.svg?auto=format",
-    "downloads": 805674,
-    "trend": 107,
-    "releasedAt": "2026-12-11T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/Q5JUV6EZAXD43P?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "The Sticker Kitchen",
-    "description": "Turn one photo into six real stickers, mailed to you",
-    "category": "AI绘画",
-    "icon": "https://ph-files.imgix.net/3a4d547d-82c7-4481-aeee-0f50b2aff6ac.png?auto=format",
-    "downloads": 403958,
-    "trend": 39,
-    "releasedAt": "2026-12-10T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/PDDAXCZXK3MENP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "TaxZen",
-    "description": "AI-Powered Tax Practice Management OS",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/1db1489b-9afd-4a59-b711-2b0f809ccab8.png?auto=format",
-    "downloads": 253805,
-    "trend": 32,
-    "releasedAt": "2026-12-10T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/M47O4SHLHPXE54?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   }
 ]
