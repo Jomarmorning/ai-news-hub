@@ -1,5 +1,53 @@
 [
   {
+    "name": "Chotzy",
+    "description": "Link-in-Bio storefront, 1-tap QR checkout & on-device AI POS",
+    "category": "开发工具",
+    "icon": "https://ph-files.imgix.net/7c6b4744-a1ab-4e1f-8623-78fa06d5aea7.svg?auto=format",
+    "downloads": 191423,
+    "trend": 71,
+    "releasedAt": "2026-12-13T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/FEONDMG3WQMRXZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Slopfilter",
+    "description": "Catch AI slop PRs before they waste maintainer time",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/b78a0907-cc4a-4bc6-9632-3bce1a59a3d1.png?auto=format",
+    "downloads": 387796,
+    "trend": 85,
+    "releasedAt": "2026-12-13T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/W2LJERMIHME6GB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "FOMO NFT Arena",
+    "description": "AI agent NFT battles on Base. Free to watch.",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/232eff5b-a0e5-4d54-a2dc-42d7ca1bfa77.jpeg?auto=format",
+    "downloads": 1072391,
+    "trend": 98,
+    "releasedAt": "2026-12-13T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/LHFMNO6DDGIJEW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Google MedGemma 2",
+    "description": "Google's open health AI model that runs on a phone",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/91cc53d7-7ec6-4d65-bd78-88b9cd2abd4c.jpeg?auto=format",
+    "downloads": 303429,
+    "trend": 75,
+    "releasedAt": "2026-12-13T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/QXHW2R5M7EVSEQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
     "name": "ZetaChess",
     "description": "A chess coach that trains you on your own mistakes",
     "category": "AI对话",
@@ -70,53 +118,5 @@
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/BE6CRT5LLRTEXG?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Jarvis",
-    "description": "A personal AI agent for your phone and laptop",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/c92ccd2c-ee06-4f64-8a93-45a4397ffa7a.svg?auto=format",
-    "downloads": 236722,
-    "trend": 47,
-    "releasedAt": "2026-12-11T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/VLYIY4HMXWGZRE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "ElvarOne",
-    "description": "A team of AI agents on your iPhone that act for you",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/999d7253-702f-44aa-9fc8-0964017a790a.png?auto=format",
-    "downloads": 319673,
-    "trend": 15,
-    "releasedAt": "2026-12-11T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/KEZJ7ZBNS4G4LB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Kiteline",
-    "description": "Your Claude Code and Codex sessions, on your phone",
-    "category": "开发工具",
-    "icon": "https://ph-files.imgix.net/e59660c2-717c-4e8a-a2af-30ef7e3990c6.svg?auto=format",
-    "downloads": 237207,
-    "trend": 75,
-    "releasedAt": "2026-12-11T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/IH4RC6IGWIM3IX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Collate",
-    "description": "Chat with PDFs using free local AI on your Mac",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/f4438f95-76f7-43f5-b7e9-52e02cb2c95e.png?auto=format",
-    "downloads": 386136,
-    "trend": 77,
-    "releasedAt": "2026-12-11T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/XT7UGBDROPPOQU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   }
 ]
