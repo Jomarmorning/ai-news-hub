@@ -1,5 +1,41 @@
 [
   {
+    "name": "Chat Report: WA Chat Analyzer",
+    "description": "- What's really in your WhatsApp chats?",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/444cbf03-5da5-49dc-803e-447e0c655dcb.png?auto=format",
+    "downloads": 638869,
+    "trend": 77,
+    "releasedAt": "2026-12-15T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/J4O625R6GRH5IL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Clean Paste for WordPress",
+    "description": "Paste from ChatGPT or Docs into WordPress, minus the junk",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/f51a4ed4-c285-40d0-9d84-d8ba35c34cb2.jpeg?auto=format",
+    "downloads": 1060908,
+    "trend": 98,
+    "releasedAt": "2026-12-15T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/RLK5PNRIKZJWUF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "CVFitr Chrome Extension",
+    "description": "Save LinkedIn jobs straight into CVFitr",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/1120a84e-5e8e-43db-99a8-3ad6897307a9.svg?auto=format",
+    "downloads": 413349,
+    "trend": 67,
+    "releasedAt": "2026-12-15T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/OSHX2M7OLKPGPZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
     "name": "Chotzy",
     "description": "Link-in-Bio storefront, 1-tap QR checkout & on-device AI POS",
     "category": "开发工具",
@@ -82,41 +118,5 @@
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/LTJR3MIQHXGVKS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Playcode",
-    "description": "UI is legacy. Build AI-native apps: chat and voice first.",
-    "category": "AI音频",
-    "icon": "https://ph-files.imgix.net/1ce3a845-74ba-4357-aeb9-e9221f0559fe.png?auto=format",
-    "downloads": 237375,
-    "trend": 27,
-    "releasedAt": "2026-12-12T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/YKNLGZOMNOEPAO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Savant",
-    "description": "20+ brain games, a daily fun fact, and weekly leagues",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/5dfa508d-83be-485c-ac16-b3651325ede2.x-icon?auto=format",
-    "downloads": 414190,
-    "trend": 10,
-    "releasedAt": "2026-12-12T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/VDEEMDUMBKHQNZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Dorise",
-    "description": "A calm AI companion that talks in English and Hindi",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/f30ddb9e-77b8-4a11-9bf9-bbe21e32c625.svg?auto=format",
-    "downloads": 310955,
-    "trend": 28,
-    "releasedAt": "2026-12-12T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/BE6CRT5LLRTEXG?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   }
 ]
