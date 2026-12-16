@@ -1,5 +1,29 @@
 [
   {
+    "name": "Clean Paste for WordPress",
+    "description": "Paste from ChatGPT or Docs into WordPress, minus the junk",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/f51a4ed4-c285-40d0-9d84-d8ba35c34cb2.jpeg?auto=format",
+    "downloads": 163104,
+    "trend": 26,
+    "releasedAt": "2026-12-15T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/RLK5PNRIKZJWUF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "PropertyPulse AI",
+    "description": "Real Estate AI Calling Agent & CRM",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/a6a6cafa-7081-4978-8e6b-fd1c34a2ea4b.png?auto=format",
+    "downloads": 345512,
+    "trend": 59,
+    "releasedAt": "2026-12-15T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/C2VN366EVVDILQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
     "name": "Chat Report: WA Chat Analyzer",
     "description": "- What's really in your WhatsApp chats?",
     "category": "AI对话",
@@ -10,18 +34,6 @@
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/J4O625R6GRH5IL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Clean Paste for WordPress",
-    "description": "Paste from ChatGPT or Docs into WordPress, minus the junk",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/f51a4ed4-c285-40d0-9d84-d8ba35c34cb2.jpeg?auto=format",
-    "downloads": 1060908,
-    "trend": 98,
-    "releasedAt": "2026-12-15T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/RLK5PNRIKZJWUF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   },
   {
     "name": "CVFitr Chrome Extension",
@@ -106,17 +118,5 @@
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/EY2NI2IBL3AERL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Dr. Pedro Yelamo Vera",
-    "description": "Same-day online doctor in English for expats in Spain",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/5790897a-1cea-45bb-852f-12f94fb30049.png?auto=format",
-    "downloads": 582453,
-    "trend": 109,
-    "releasedAt": "2026-12-12T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/LTJR3MIQHXGVKS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   }
 ]
