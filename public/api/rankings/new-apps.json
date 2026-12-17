@@ -1,5 +1,65 @@
 [
   {
+    "name": "Polluxa",
+    "description": "AI Sales CRM, Lead Generation & Outreach Automation",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/dcad6f9e-8f4e-4a81-baf0-acbdf91a4987.png?auto=format",
+    "downloads": 591290,
+    "trend": 103,
+    "releasedAt": "2026-12-17T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/3KW5PY5JT57YJ2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Thauma 2.0",
+    "description": "Compare 4 AI models side by side + 9 live AI leaderboards",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/37c3963c-1d8d-479b-b377-23853182a8fa.png?auto=format",
+    "downloads": 498500,
+    "trend": 66,
+    "releasedAt": "2026-12-17T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/M3D77CBVGJU26W?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Agent Readiness",
+    "description": "See if AI shopping agents can read your store",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/cffef472-f2df-429f-bcb2-0d94dce5789d.png?auto=format",
+    "downloads": 406471,
+    "trend": 55,
+    "releasedAt": "2026-12-17T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/F276J3BLMTEJJW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "SS 202 vs 304 - Price Per Kg",
+    "description": "Stainless Steel Stockisr Sheets & Coils",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/0fc7cce9-033c-4e5c-bc5b-2db6ec58fda6.png?auto=format",
+    "downloads": 570532,
+    "trend": 12,
+    "releasedAt": "2026-12-17T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/Q6PXEUJTIHLIOW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Humigent",
+    "description": "Applied AI for Pharma & Biotech",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/16e13052-3e9f-4ab0-be1b-c37aacb27550.png?auto=format",
+    "downloads": 1073758,
+    "trend": 80,
+    "releasedAt": "2026-12-17T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/JYHWWFN6VF3E5E?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
     "name": "Mossaique",
     "description": "Design and development tools, curated by hand",
     "category": "开发工具",
@@ -58,65 +118,5 @@
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/YHKADAAH5RDVOZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Accurate Legal Billing",
-    "description": "AI-Powered OCG Compliance",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/5ec336be-9840-4ee3-a6d5-3a33f38f7332.jpeg?auto=format",
-    "downloads": 230860,
-    "trend": 80,
-    "releasedAt": "2026-12-16T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/A3VFL5WNTLVFW5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "AIHandoff",
-    "description": "Switch ChatGPT, Claude & Gemini without re-explaining",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/347cac72-bcd1-4118-a4da-402d2a603383.png?auto=format",
-    "downloads": 821008,
-    "trend": 38,
-    "releasedAt": "2026-12-16T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/DI4QLTZXDRHMKZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Pemberley",
-    "description": "Claude Code for Marketing",
-    "category": "开发工具",
-    "icon": "https://ph-files.imgix.net/e4e24142-5827-486a-aa3b-4de0093db4aa.png?auto=format",
-    "downloads": 364781,
-    "trend": 109,
-    "releasedAt": "2026-12-16T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/ZI2E5OK2LAXAG6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Taivan Tuuh",
-    "description": "Ad-free Mongolian sleep stories, audiobooks & 30 sounds",
-    "category": "AI音频",
-    "icon": "https://ph-files.imgix.net/e6238ae6-b971-4edc-8eea-427e30d863a0.svg?auto=format",
-    "downloads": 290935,
-    "trend": 55,
-    "releasedAt": "2026-12-16T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/2BJ2G37MRXZE5N?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Qualify You",
-    "description": "Manage technical training and verify real-world skills",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/e41712ed-fcf0-459b-a532-5c874c9369a2.png?auto=format",
-    "downloads": 178102,
-    "trend": 48,
-    "releasedAt": "2026-12-16T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/26KM7VEKMJQMRA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   }
 ]
