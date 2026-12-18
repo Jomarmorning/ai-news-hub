@@ -4,12 +4,60 @@
     "description": "AI Sales CRM, Lead Generation & Outreach Automation",
     "category": "AI对话",
     "icon": "https://ph-files.imgix.net/dcad6f9e-8f4e-4a81-baf0-acbdf91a4987.png?auto=format",
-    "downloads": 591290,
-    "trend": 103,
+    "downloads": 808856,
+    "trend": 89,
     "releasedAt": "2026-12-17T08:01:00Z",
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/3KW5PY5JT57YJ2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Agent Readiness",
+    "description": "See if AI shopping agents can read your store",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/cffef472-f2df-429f-bcb2-0d94dce5789d.png?auto=format",
+    "downloads": 401442,
+    "trend": 63,
+    "releasedAt": "2026-12-17T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/F276J3BLMTEJJW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "SS 202 vs 304 - Price Per Kg",
+    "description": "Stainless Steel Stockisr Sheets & Coils",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/0fc7cce9-033c-4e5c-bc5b-2db6ec58fda6.png?auto=format",
+    "downloads": 472501,
+    "trend": 56,
+    "releasedAt": "2026-12-17T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/Q6PXEUJTIHLIOW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Humigent",
+    "description": "Applied AI for Pharma & Biotech",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/16e13052-3e9f-4ab0-be1b-c37aacb27550.png?auto=format",
+    "downloads": 129041,
+    "trend": 50,
+    "releasedAt": "2026-12-17T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/JYHWWFN6VF3E5E?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "AI Tech Radar",
+    "description": "Discover AI tools, open-source repos, and models",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/f2f1be40-ca3e-44a7-9956-b018091979b9.svg?auto=format",
+    "downloads": 1014834,
+    "trend": 23,
+    "releasedAt": "2026-12-17T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/AXXFCWE6HW3K5V?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   },
   {
     "name": "Thauma 2.0",
@@ -22,42 +70,6 @@
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/M3D77CBVGJU26W?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Agent Readiness",
-    "description": "See if AI shopping agents can read your store",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/cffef472-f2df-429f-bcb2-0d94dce5789d.png?auto=format",
-    "downloads": 406471,
-    "trend": 55,
-    "releasedAt": "2026-12-17T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/F276J3BLMTEJJW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "SS 202 vs 304 - Price Per Kg",
-    "description": "Stainless Steel Stockisr Sheets & Coils",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/0fc7cce9-033c-4e5c-bc5b-2db6ec58fda6.png?auto=format",
-    "downloads": 570532,
-    "trend": 12,
-    "releasedAt": "2026-12-17T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/Q6PXEUJTIHLIOW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Humigent",
-    "description": "Applied AI for Pharma & Biotech",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/16e13052-3e9f-4ab0-be1b-c37aacb27550.png?auto=format",
-    "downloads": 1073758,
-    "trend": 80,
-    "releasedAt": "2026-12-17T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/JYHWWFN6VF3E5E?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   },
   {
     "name": "Mossaique",
@@ -106,17 +118,5 @@
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/E5CFPW2DHZHATU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "AEO CTRL",
-    "description": "Track Google rankings & AI search visibility on mobile",
-    "category": "AI搜索",
-    "icon": "https://ph-files.imgix.net/85d164d1-bd7c-4064-9581-69dc7d53f40e.png?auto=format",
-    "downloads": 193750,
-    "trend": 61,
-    "releasedAt": "2026-12-16T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/YHKADAAH5RDVOZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   }
 ]
