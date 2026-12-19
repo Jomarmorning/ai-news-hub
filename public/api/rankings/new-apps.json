@@ -1,5 +1,77 @@
 [
   {
+    "name": "WorthKite",
+    "description": "AI agents find the resale margin. You make the call.",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/a9fc487e-a7ed-4c4d-bb16-ac90516a4851.svg?auto=format",
+    "downloads": 391918,
+    "trend": 38,
+    "releasedAt": "2026-12-18T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/HNRPKDO2VOVQPO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "MercantGrid Replay",
+    "description": "See what AI did before it closed a client ticket",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/launch-image-uploads/025c7967-2cb7-4d36-9041-6d4e54a36285/34dc90c7d99fd6d5a113f4e9b1ce2a05943c6ac322510a7f331076e571d47f30.png?auto=format",
+    "downloads": 686773,
+    "trend": 25,
+    "releasedAt": "2026-12-18T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/UTFPJCISJZTSIP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Point Studio",
+    "description": "Sketch a page, move it with a pinch, export the HTML",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/launch-image-uploads/082d99de-02c2-4dd2-a9d0-ce2dc7662292/1a0513a34c89bdf15ca22cb689f973f17dfc76db476049b2433f83666d104bb8.png?auto=format",
+    "downloads": 931417,
+    "trend": 56,
+    "releasedAt": "2026-12-18T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/2XIXJYKYFG6OB7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "CoLoopers",
+    "description": "AI security audits for agents and LLM applications",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/launch-image-uploads/35a5c1e9-180d-4060-8b3c-c0854479747e/97ce7ce59b250ea82cc3dbf3e98c2b5dc77e671e3acff9d5d17d9a12a75af25e.webp?auto=format",
+    "downloads": 127004,
+    "trend": 57,
+    "releasedAt": "2026-12-18T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/CWACKADLQDZL4X?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "SOGS - Swing or Get Swung",
+    "description": "A competitive 5v5 FPS for IOS, no aim assist",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/launch-image-uploads/266f5eca-7de0-45d3-8f78-2670668a9cd8/8e4f3d76bdb941194e54d61596f3a1ba2fb9f9143631095eae8a47e23a054137.png?auto=format",
+    "downloads": 898063,
+    "trend": 24,
+    "releasedAt": "2026-12-18T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/3RTLYOH562BYPR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Baron Buff",
+    "description": "LoL AI coach",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/d5a28425-dd75-4ba5-b428-a8a70f06b61f.png?auto=format",
+    "downloads": 1030307,
+    "trend": 76,
+    "releasedAt": "2026-12-18T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/XG5K26KPGDOVHS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
     "name": "UserLoop",
     "description": "Run surveys from Claude or ChatGPT",
     "category": "AI对话",
@@ -24,18 +96,6 @@
     "url": "https://www.producthunt.com/r/62QXC7UMBELSXJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   },
   {
-    "name": "WorthKite",
-    "description": "AI agents find the resale margin. You make the call.",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/a9fc487e-a7ed-4c4d-bb16-ac90516a4851.svg?auto=format",
-    "downloads": 510782,
-    "trend": 67,
-    "releasedAt": "2026-12-18T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/HNRPKDO2VOVQPO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
     "name": "TeamAbled",
     "description": "Where humans and AI agents get on the same page",
     "category": "AI对话",
@@ -58,65 +118,5 @@
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/7EXJATA2QL6KAN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "MercantGrid Replay",
-    "description": "See what AI did before it closed a client ticket",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/launch-image-uploads/025c7967-2cb7-4d36-9041-6d4e54a36285/34dc90c7d99fd6d5a113f4e9b1ce2a05943c6ac322510a7f331076e571d47f30.png?auto=format",
-    "downloads": 870167,
-    "trend": 21,
-    "releasedAt": "2026-12-18T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/UTFPJCISJZTSIP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Point Studio",
-    "description": "Sketch a page, move it with a pinch, export the HTML",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/launch-image-uploads/082d99de-02c2-4dd2-a9d0-ce2dc7662292/1a0513a34c89bdf15ca22cb689f973f17dfc76db476049b2433f83666d104bb8.png?auto=format",
-    "downloads": 134828,
-    "trend": 57,
-    "releasedAt": "2026-12-18T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/2XIXJYKYFG6OB7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Myrmivo",
-    "description": "Let your AI coding agents talk to each other",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/launch-image-uploads/cb40d451-122d-4421-bc13-804367bca647/23bac6021a4155244ebd04ad91dc2b713dffd571463acc9139f27dda29ea0319.png?auto=format",
-    "downloads": 876786,
-    "trend": 86,
-    "releasedAt": "2026-12-18T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/CD6IXOT55FQ33W?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Polluxa",
-    "description": "AI Sales CRM, Lead Generation & Outreach Automation",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/dcad6f9e-8f4e-4a81-baf0-acbdf91a4987.png?auto=format",
-    "downloads": 808856,
-    "trend": 89,
-    "releasedAt": "2026-12-17T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/3KW5PY5JT57YJ2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Agent Readiness",
-    "description": "See if AI shopping agents can read your store",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/cffef472-f2df-429f-bcb2-0d94dce5789d.png?auto=format",
-    "downloads": 401442,
-    "trend": 63,
-    "releasedAt": "2026-12-17T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/F276J3BLMTEJJW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   }
 ]
