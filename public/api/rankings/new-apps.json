@@ -1,5 +1,41 @@
 [
   {
+    "name": "DetectifAI",
+    "description": "Detect AI voices, verify speakers and see who answered",
+    "category": "AI音频",
+    "icon": "https://ph-files.imgix.net/e4b4e2a9-7a82-43e2-aa78-a4a756e3ff3f.png?auto=format",
+    "downloads": 260051,
+    "trend": 31,
+    "releasedAt": "2026-12-19T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/3RXRED3LZUUEJ3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "FleetApt",
+    "description": "Billing and accounting for lorry and container transporters",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/28b6aedc-5703-4951-b4cc-5127e203395f.png?auto=format",
+    "downloads": 945930,
+    "trend": 64,
+    "releasedAt": "2026-12-19T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/B5NK632G5HNQAG?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "BoothChoice",
+    "description": "Compare craft fairs before paying the booth fee",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/2e83d3a8-e433-4944-bc7f-9ce312b30dd1.png?auto=format",
+    "downloads": 651735,
+    "trend": 104,
+    "releasedAt": "2026-12-19T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/O3AQR4JMFD7ABE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
     "name": "WorthKite",
     "description": "AI agents find the resale margin. You make the call.",
     "category": "AI对话",
@@ -82,41 +118,5 @@
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/YW45HW3XM4C742?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Heirroom Stories",
-    "description": "Turn keepsakes into a little museum of familiar voices",
-    "category": "AI音频",
-    "icon": "https://ph-files.imgix.net/launch-image-uploads/bd2f16b3-78c1-446b-a4f3-94eaf514a85d/7fdd0e09ec7820e06e1332e69a30dc0895bebc188d832d016fa8a08e6f186fd7.png?auto=format",
-    "downloads": 468884,
-    "trend": 23,
-    "releasedAt": "2026-12-18T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/62QXC7UMBELSXJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "TeamAbled",
-    "description": "Where humans and AI agents get on the same page",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/4ba6dd2a-c6d4-4036-bac1-bdc8593d763b.png?auto=format",
-    "downloads": 702258,
-    "trend": 27,
-    "releasedAt": "2026-12-18T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/DSGUE2GD4A5OXS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "C-Food",
-    "description": "A 3D Chinese food map and AI menu guide for SF & NYC",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/0e5ac75c-26c0-4632-affa-fe1b2d8fa0f1.svg?auto=format",
-    "downloads": 492085,
-    "trend": 52,
-    "releasedAt": "2026-12-18T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/7EXJATA2QL6KAN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   }
 ]
