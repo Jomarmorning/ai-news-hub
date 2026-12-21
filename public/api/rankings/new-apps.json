@@ -4,12 +4,72 @@
     "description": "Crypto invoice tracking for freelancers",
     "category": "AI音频",
     "icon": "https://ph-files.imgix.net/launch-image-uploads/a1bc3480-4cb9-4066-96e0-b9ecb67000fe/55be3d455cd0fb836185b9f84ea2e9118a5ede2c4ca5d8823940b83bcf1fcf01.png?auto=format",
-    "downloads": 638554,
-    "trend": 83,
+    "downloads": 526708,
+    "trend": 76,
     "releasedAt": "2026-12-20T08:01:00Z",
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/XTK4EUAUPCONX3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "hookmachineai.com",
+    "description": "Develop the hook. Then make the video.",
+    "category": "AI视频",
+    "icon": "https://ph-files.imgix.net/75352797-7f5f-4fac-a852-2d3bd7ea7d5b.png?auto=format",
+    "downloads": 406887,
+    "trend": 37,
+    "releasedAt": "2026-12-20T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/DXRMDBGBPBAZJC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Slide Magic Designer Skill",
+    "description": "Teach your AI agent to design real slide decks",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/92cd62d5-19bd-465f-bba8-2ccea93dbbf5.png?auto=format",
+    "downloads": 729495,
+    "trend": 86,
+    "releasedAt": "2026-12-20T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/NP5M3J7QCFH4L6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Fuhehu Pouch Dieline Generator",
+    "description": "Create 1:1 pouch dielines in AI, PDF and SVG",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/19f440ec-df6f-412a-8faa-96c3eacf1d06.png?auto=format",
+    "downloads": 374238,
+    "trend": 40,
+    "releasedAt": "2026-12-20T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/IRRFDHQITFC43D?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "mcp-kavach",
+    "description": "Catch prompt injection and leaked keys in AI agent setups",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/1af1cff6-00ca-4093-a168-3db29c5572ba.png?auto=format",
+    "downloads": 349723,
+    "trend": 23,
+    "releasedAt": "2026-12-20T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/IJJRFPQFS5CYV6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "SCRMAI",
+    "description": "AI-Powered School & Education CRM",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/8db4a314-53d4-476a-ba52-bd5db8294e14.svg?auto=format",
+    "downloads": 792127,
+    "trend": 59,
+    "releasedAt": "2026-12-20T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/DIYQ7KZ4LC6IQJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   },
   {
     "name": "stampede",
@@ -36,54 +96,6 @@
     "url": "https://www.producthunt.com/r/ISNRZF2WPRWI5Q?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   },
   {
-    "name": "hookmachineai.com",
-    "description": "Develop the hook. Then make the video.",
-    "category": "AI视频",
-    "icon": "https://ph-files.imgix.net/75352797-7f5f-4fac-a852-2d3bd7ea7d5b.png?auto=format",
-    "downloads": 925108,
-    "trend": 47,
-    "releasedAt": "2026-12-20T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/DXRMDBGBPBAZJC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Slide Magic Designer Skill",
-    "description": "Teach your AI agent to design real slide decks",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/92cd62d5-19bd-465f-bba8-2ccea93dbbf5.png?auto=format",
-    "downloads": 1070369,
-    "trend": 60,
-    "releasedAt": "2026-12-20T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/NP5M3J7QCFH4L6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Fuhehu Pouch Dieline Generator",
-    "description": "Create 1:1 pouch dielines in AI, PDF and SVG",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/19f440ec-df6f-412a-8faa-96c3eacf1d06.png?auto=format",
-    "downloads": 989585,
-    "trend": 25,
-    "releasedAt": "2026-12-20T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/IRRFDHQITFC43D?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "mcp-kavach",
-    "description": "Catch prompt injection and leaked keys in AI agent setups",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/1af1cff6-00ca-4093-a168-3db29c5572ba.png?auto=format",
-    "downloads": 532532,
-    "trend": 30,
-    "releasedAt": "2026-12-20T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/IJJRFPQFS5CYV6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
     "name": "DetectifAI",
     "description": "Detect AI voices, verify speakers and see who answered",
     "category": "AI音频",
@@ -106,17 +118,5 @@
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/B5NK632G5HNQAG?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "BoothChoice",
-    "description": "Compare craft fairs before paying the booth fee",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/2e83d3a8-e433-4944-bc7f-9ce312b30dd1.png?auto=format",
-    "downloads": 651735,
-    "trend": 104,
-    "releasedAt": "2026-12-19T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/O3AQR4JMFD7ABE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   }
 ]
