@@ -4,12 +4,60 @@
     "description": "AI self-reflection & soulful matching on a 3D Inner Planet",
     "category": "AI对话",
     "icon": "https://ph-files.imgix.net/1dd0bab7-920d-4a95-8d92-86c528d84582.svg?auto=format",
-    "downloads": 514562,
-    "trend": 104,
+    "downloads": 791991,
+    "trend": 75,
     "releasedAt": "2026-12-21T08:01:00Z",
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/6GGHRMOWZRILKD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Chatty",
+    "description": "Free anonymous stranger chat. No sign-up.",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/0226163a-351f-449f-82b4-a17a37a73332.png?auto=format",
+    "downloads": 917231,
+    "trend": 89,
+    "releasedAt": "2026-12-21T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/2YVKVF3W74A74V?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Orichalcum",
+    "description": "Project management for developers who build with AI",
+    "category": "开发工具",
+    "icon": "https://ph-files.imgix.net/e1c7c31c-ee1a-4840-bf78-6506fe437386.png?auto=format",
+    "downloads": 308371,
+    "trend": 32,
+    "releasedAt": "2026-12-21T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/XM5OXMRTVU7WMJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "JuveBuzz",
+    "description": "Daily English practice and quizzes for kids",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/2b5dc4d4-8c62-475d-b680-a2792c93b4fa.svg?auto=format",
+    "downloads": 235451,
+    "trend": 106,
+    "releasedAt": "2026-12-21T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/AAI7MPROUF7WEZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "PremiumPin",
+    "description": "145M+ US property records via web, REST API & AI MCP",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/6415f968-2d52-4d22-907d-d9bb5e559093.png?auto=format",
+    "downloads": 942241,
+    "trend": 41,
+    "releasedAt": "2026-12-21T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/JTSKWXQLVNJYDS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   },
   {
     "name": "Prompt2Signal",
@@ -24,42 +72,6 @@
     "url": "https://www.producthunt.com/r/55DWUKHVJEJ3F5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   },
   {
-    "name": "Chatty",
-    "description": "Free anonymous stranger chat. No sign-up.",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/0226163a-351f-449f-82b4-a17a37a73332.png?auto=format",
-    "downloads": 341877,
-    "trend": 57,
-    "releasedAt": "2026-12-21T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/2YVKVF3W74A74V?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Orichalcum",
-    "description": "Project management for developers who build with AI",
-    "category": "开发工具",
-    "icon": "https://ph-files.imgix.net/e1c7c31c-ee1a-4840-bf78-6506fe437386.png?auto=format",
-    "downloads": 100168,
-    "trend": 28,
-    "releasedAt": "2026-12-21T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/XM5OXMRTVU7WMJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "JuveBuzz",
-    "description": "Daily English practice and quizzes for kids",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/2b5dc4d4-8c62-475d-b680-a2792c93b4fa.svg?auto=format",
-    "downloads": 966083,
-    "trend": 46,
-    "releasedAt": "2026-12-21T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/AAI7MPROUF7WEZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
     "name": "Supplier billing demo",
     "description": "See what's unbilled and unpaid after a price increase",
     "category": "AI对话",
@@ -70,18 +82,6 @@
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/5HWQRAE3KEG75I?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "PremiumPin",
-    "description": "145M+ US property records via web, REST API & AI MCP",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/6415f968-2d52-4d22-907d-d9bb5e559093.png?auto=format",
-    "downloads": 282683,
-    "trend": 80,
-    "releasedAt": "2026-12-21T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/JTSKWXQLVNJYDS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   },
   {
     "name": "RemitSlate",
