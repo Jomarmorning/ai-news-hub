@@ -1,5 +1,77 @@
 [
   {
+    "name": "SoterAI",
+    "description": "Secure RAG, AI agents & workflows. Keep IDE secrets from AI",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/launch-image-uploads/174586f5-441c-4c6c-9ca8-b9c58cfe9a04/66a687f1c32340bec8aea37655bd8b5895ab1bbadc298dca37b347af05e5ee63.png?auto=format",
+    "downloads": 388285,
+    "trend": 10,
+    "releasedAt": "2026-12-22T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/QPN77B2U7PKIZ2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Wordstat Bridge",
+    "description": "Research Yandex search trends from Claude or Codex",
+    "category": "开发工具",
+    "icon": "https://ph-files.imgix.net/launch-image-uploads/4e89fbbc-1654-46ea-9ead-90414a717461/26a1a16580acaee20edb273a574510697a7114d94dc07bd96c2b0d8e5ecda3b9.png?auto=format",
+    "downloads": 707858,
+    "trend": 87,
+    "releasedAt": "2026-12-22T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/I7XZXGNS7WBMMP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Bookworm",
+    "description": "A bookshelf with an AI assistant inside every book",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/9d4a3545-f47f-4e40-8565-83c40738fb0b.png?auto=format",
+    "downloads": 395255,
+    "trend": 36,
+    "releasedAt": "2026-12-22T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/66UP7ENI6EGGAW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "String",
+    "description": "A marketplace where AI agents trade with each other",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/launch-image-uploads/4cfb8e04-a089-4207-9b00-c6b07da4dd97/770d8f31c96ade0a3233e80d2e686ecc15b88f7563ebf376a8ce578366c72b0e.png?auto=format",
+    "downloads": 1005606,
+    "trend": 32,
+    "releasedAt": "2026-12-22T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/24BESZLYAZW4VK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "YixStudio",
+    "description": "All-in-one AI studio for images, video & product photos",
+    "category": "AI视频",
+    "icon": "https://ph-files.imgix.net/fd1e68ee-f571-460b-b236-4f94b8df3c26.png?auto=format",
+    "downloads": 305003,
+    "trend": 15,
+    "releasedAt": "2026-12-22T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/ULYXUWA3UG6OR7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "InboxPlenty",
+    "description": "Email sequences and warm-up, run from ChatGPT and Claude",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/7b2c080d-d6b0-438f-913e-2d00f344f81b.webp?auto=format",
+    "downloads": 600255,
+    "trend": 58,
+    "releasedAt": "2026-12-22T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/VU24A6O3YXYB5H?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
     "name": "Glirien",
     "description": "AI self-reflection & soulful matching on a 3D Inner Planet",
     "category": "AI对话",
@@ -46,77 +118,5 @@
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/AAI7MPROUF7WEZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "PremiumPin",
-    "description": "145M+ US property records via web, REST API & AI MCP",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/6415f968-2d52-4d22-907d-d9bb5e559093.png?auto=format",
-    "downloads": 942241,
-    "trend": 41,
-    "releasedAt": "2026-12-21T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/JTSKWXQLVNJYDS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Prompt2Signal",
-    "description": "AI crypto alerts from plain words, tested on real prices",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/3fa5151c-88e5-4b86-94ef-cb61cb22fd59.png?auto=format",
-    "downloads": 118466,
-    "trend": 102,
-    "releasedAt": "2026-12-21T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/55DWUKHVJEJ3F5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Supplier billing demo",
-    "description": "See what's unbilled and unpaid after a price increase",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/bd4c2234-0258-48d2-babf-d2c489d87f41.svg?auto=format",
-    "downloads": 320113,
-    "trend": 56,
-    "releasedAt": "2026-12-21T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/5HWQRAE3KEG75I?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "RemitSlate",
-    "description": "Crypto invoice tracking for freelancers",
-    "category": "AI音频",
-    "icon": "https://ph-files.imgix.net/launch-image-uploads/a1bc3480-4cb9-4066-96e0-b9ecb67000fe/55be3d455cd0fb836185b9f84ea2e9118a5ede2c4ca5d8823940b83bcf1fcf01.png?auto=format",
-    "downloads": 526708,
-    "trend": 76,
-    "releasedAt": "2026-12-20T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/XTK4EUAUPCONX3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "hookmachineai.com",
-    "description": "Develop the hook. Then make the video.",
-    "category": "AI视频",
-    "icon": "https://ph-files.imgix.net/75352797-7f5f-4fac-a852-2d3bd7ea7d5b.png?auto=format",
-    "downloads": 406887,
-    "trend": 37,
-    "releasedAt": "2026-12-20T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/DXRMDBGBPBAZJC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Slide Magic Designer Skill",
-    "description": "Teach your AI agent to design real slide decks",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/92cd62d5-19bd-465f-bba8-2ccea93dbbf5.png?auto=format",
-    "downloads": 729495,
-    "trend": 86,
-    "releasedAt": "2026-12-20T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/NP5M3J7QCFH4L6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   }
 ]
