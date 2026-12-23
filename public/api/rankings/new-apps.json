@@ -1,5 +1,53 @@
 [
   {
+    "name": "Quotavani",
+    "description": "Price jobs for profit. Quote, invoice and track payments.",
+    "category": "AI音频",
+    "icon": "https://ph-files.imgix.net/14ff2af4-b6b1-49d9-9000-24c3b27a445a.svg?auto=format",
+    "downloads": 119351,
+    "trend": 84,
+    "releasedAt": "2026-12-22T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/X2GB6M2HTOPMQT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "The AI Math Solver",
+    "description": "Solve any math problem with verified step-by-step solutions",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/42469e0c-5da2-4d40-acdd-37e93e790324.svg?auto=format",
+    "downloads": 1003710,
+    "trend": 54,
+    "releasedAt": "2026-12-22T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/S3BPAYRUNYHYYF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "EuroPaie",
+    "description": "Work and move across Europe with fewer surprises",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/7e526c7b-3949-4be5-855b-45cda88e83bd.png?auto=format",
+    "downloads": 242597,
+    "trend": 81,
+    "releasedAt": "2026-12-22T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/5XUL5WUN6HKCSO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Razensi",
+    "description": "Build voice agents for your website and phone line",
+    "category": "AI音频",
+    "icon": "https://ph-files.imgix.net/launch-image-uploads/ecf2d14e-329e-4abc-ae13-456d6b20b304/da59c3eddd061422a325b337616684fd73dd0e59999ca2ffb165cfb9a0c1ff60.png?auto=format",
+    "downloads": 422151,
+    "trend": 70,
+    "releasedAt": "2026-12-22T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/MB3BHPAZKFMSNN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
     "name": "SoterAI",
     "description": "Secure RAG, AI agents & workflows. Keep IDE secrets from AI",
     "category": "AI对话",
@@ -70,53 +118,5 @@
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/VU24A6O3YXYB5H?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Glirien",
-    "description": "AI self-reflection & soulful matching on a 3D Inner Planet",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/1dd0bab7-920d-4a95-8d92-86c528d84582.svg?auto=format",
-    "downloads": 791991,
-    "trend": 75,
-    "releasedAt": "2026-12-21T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/6GGHRMOWZRILKD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Chatty",
-    "description": "Free anonymous stranger chat. No sign-up.",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/0226163a-351f-449f-82b4-a17a37a73332.png?auto=format",
-    "downloads": 917231,
-    "trend": 89,
-    "releasedAt": "2026-12-21T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/2YVKVF3W74A74V?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Orichalcum",
-    "description": "Project management for developers who build with AI",
-    "category": "开发工具",
-    "icon": "https://ph-files.imgix.net/e1c7c31c-ee1a-4840-bf78-6506fe437386.png?auto=format",
-    "downloads": 308371,
-    "trend": 32,
-    "releasedAt": "2026-12-21T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/XM5OXMRTVU7WMJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "JuveBuzz",
-    "description": "Daily English practice and quizzes for kids",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/2b5dc4d4-8c62-475d-b680-a2792c93b4fa.svg?auto=format",
-    "downloads": 235451,
-    "trend": 106,
-    "releasedAt": "2026-12-21T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/AAI7MPROUF7WEZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   }
 ]
