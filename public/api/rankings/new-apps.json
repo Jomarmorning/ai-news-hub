@@ -1,5 +1,77 @@
 [
   {
+    "name": "GoAISong",
+    "description": "AI song studio: generate, rewrite sections, master locally",
+    "category": "AI写作",
+    "icon": "https://ph-files.imgix.net/e6e22864-60c7-4235-af31-c54cf4bb3275.png?auto=format",
+    "downloads": 638178,
+    "trend": 81,
+    "releasedAt": "2026-12-23T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/42QD3Q3DP7TD2Q?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Desi Battleground",
+    "description": "Village battle game: jump off a flying charpai and fight",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/fa05734e-eb92-4ee6-ab73-033a34bb647b.jpeg?auto=format",
+    "downloads": 1008044,
+    "trend": 60,
+    "releasedAt": "2026-12-23T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/P632POFZWJP3UJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "OCRPlus",
+    "description": "Zero-training OCR for vertical Chinese & archival PDFs",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/91a22091-43dd-427d-b83c-c14c92b28b6b.svg?auto=format",
+    "downloads": 1064213,
+    "trend": 80,
+    "releasedAt": "2026-12-23T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/RDV6QOBJADOJL6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "OneByOne",
+    "description": "Clear your Outlook inbox, one email at a time",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/21317802-6dd8-4a87-a007-39fb55edefe0.svg?auto=format",
+    "downloads": 776173,
+    "trend": 92,
+    "releasedAt": "2026-12-23T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/DEOGULQ3O3MOJ3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Smart Sudoku",
+    "description": "Free 72-Technique Sudoku Solver & AI Coach",
+    "category": "AI绘画",
+    "icon": "https://ph-files.imgix.net/ee77718e-628c-45b3-8988-e1ff77b9700c.webp?auto=format",
+    "downloads": 372202,
+    "trend": 16,
+    "releasedAt": "2026-12-23T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/VZARA2RMV2RPNP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "RegeX",
+    "description": "Find the hidden charges draining your bank account",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/e56228d0-66bb-4dc2-a757-38da5bf462af.svg?auto=format",
+    "downloads": 790839,
+    "trend": 23,
+    "releasedAt": "2026-12-23T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/J2MOSPYIPY72BC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
     "name": "Quotavani",
     "description": "Price jobs for profit. Quote, invoice and track payments.",
     "category": "AI音频",
@@ -46,77 +118,5 @@
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/MB3BHPAZKFMSNN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "SoterAI",
-    "description": "Secure RAG, AI agents & workflows. Keep IDE secrets from AI",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/launch-image-uploads/174586f5-441c-4c6c-9ca8-b9c58cfe9a04/66a687f1c32340bec8aea37655bd8b5895ab1bbadc298dca37b347af05e5ee63.png?auto=format",
-    "downloads": 388285,
-    "trend": 10,
-    "releasedAt": "2026-12-22T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/QPN77B2U7PKIZ2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Wordstat Bridge",
-    "description": "Research Yandex search trends from Claude or Codex",
-    "category": "开发工具",
-    "icon": "https://ph-files.imgix.net/launch-image-uploads/4e89fbbc-1654-46ea-9ead-90414a717461/26a1a16580acaee20edb273a574510697a7114d94dc07bd96c2b0d8e5ecda3b9.png?auto=format",
-    "downloads": 707858,
-    "trend": 87,
-    "releasedAt": "2026-12-22T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/I7XZXGNS7WBMMP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Bookworm",
-    "description": "A bookshelf with an AI assistant inside every book",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/9d4a3545-f47f-4e40-8565-83c40738fb0b.png?auto=format",
-    "downloads": 395255,
-    "trend": 36,
-    "releasedAt": "2026-12-22T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/66UP7ENI6EGGAW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "String",
-    "description": "A marketplace where AI agents trade with each other",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/launch-image-uploads/4cfb8e04-a089-4207-9b00-c6b07da4dd97/770d8f31c96ade0a3233e80d2e686ecc15b88f7563ebf376a8ce578366c72b0e.png?auto=format",
-    "downloads": 1005606,
-    "trend": 32,
-    "releasedAt": "2026-12-22T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/24BESZLYAZW4VK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "YixStudio",
-    "description": "All-in-one AI studio for images, video & product photos",
-    "category": "AI视频",
-    "icon": "https://ph-files.imgix.net/fd1e68ee-f571-460b-b236-4f94b8df3c26.png?auto=format",
-    "downloads": 305003,
-    "trend": 15,
-    "releasedAt": "2026-12-22T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/ULYXUWA3UG6OR7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "InboxPlenty",
-    "description": "Email sequences and warm-up, run from ChatGPT and Claude",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/7b2c080d-d6b0-438f-913e-2d00f344f81b.webp?auto=format",
-    "downloads": 600255,
-    "trend": 58,
-    "releasedAt": "2026-12-22T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/VU24A6O3YXYB5H?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   }
 ]
