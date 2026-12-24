@@ -4,12 +4,72 @@
     "description": "AI song studio: generate, rewrite sections, master locally",
     "category": "AI写作",
     "icon": "https://ph-files.imgix.net/e6e22864-60c7-4235-af31-c54cf4bb3275.png?auto=format",
-    "downloads": 638178,
-    "trend": 81,
+    "downloads": 196620,
+    "trend": 59,
     "releasedAt": "2026-12-23T08:01:00Z",
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/42QD3Q3DP7TD2Q?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "OCRPlus",
+    "description": "Zero-training OCR for vertical Chinese & archival PDFs",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/91a22091-43dd-427d-b83c-c14c92b28b6b.svg?auto=format",
+    "downloads": 173648,
+    "trend": 65,
+    "releasedAt": "2026-12-23T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/RDV6QOBJADOJL6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "OneByOne",
+    "description": "Clear your Outlook inbox, one email at a time",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/21317802-6dd8-4a87-a007-39fb55edefe0.svg?auto=format",
+    "downloads": 562298,
+    "trend": 98,
+    "releasedAt": "2026-12-23T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/DEOGULQ3O3MOJ3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Smart Sudoku",
+    "description": "Free 72-Technique Sudoku Solver & AI Coach",
+    "category": "AI绘画",
+    "icon": "https://ph-files.imgix.net/ee77718e-628c-45b3-8988-e1ff77b9700c.webp?auto=format",
+    "downloads": 664950,
+    "trend": 86,
+    "releasedAt": "2026-12-23T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/VZARA2RMV2RPNP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "RegeX",
+    "description": "Find the hidden charges draining your bank account",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/e56228d0-66bb-4dc2-a757-38da5bf462af.svg?auto=format",
+    "downloads": 255330,
+    "trend": 32,
+    "releasedAt": "2026-12-23T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/J2MOSPYIPY72BC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Honey Trail: Logic Puzzle",
+    "description": "A calm honeycomb puzzle: one line through every cell",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/3acdc981-05fe-43f0-9249-a6603c780d13.png?auto=format",
+    "downloads": 858886,
+    "trend": 46,
+    "releasedAt": "2026-12-23T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/SAK2JVY2K3AY33?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   },
   {
     "name": "Desi Battleground",
@@ -22,54 +82,6 @@
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/P632POFZWJP3UJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "OCRPlus",
-    "description": "Zero-training OCR for vertical Chinese & archival PDFs",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/91a22091-43dd-427d-b83c-c14c92b28b6b.svg?auto=format",
-    "downloads": 1064213,
-    "trend": 80,
-    "releasedAt": "2026-12-23T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/RDV6QOBJADOJL6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "OneByOne",
-    "description": "Clear your Outlook inbox, one email at a time",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/21317802-6dd8-4a87-a007-39fb55edefe0.svg?auto=format",
-    "downloads": 776173,
-    "trend": 92,
-    "releasedAt": "2026-12-23T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/DEOGULQ3O3MOJ3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Smart Sudoku",
-    "description": "Free 72-Technique Sudoku Solver & AI Coach",
-    "category": "AI绘画",
-    "icon": "https://ph-files.imgix.net/ee77718e-628c-45b3-8988-e1ff77b9700c.webp?auto=format",
-    "downloads": 372202,
-    "trend": 16,
-    "releasedAt": "2026-12-23T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/VZARA2RMV2RPNP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "RegeX",
-    "description": "Find the hidden charges draining your bank account",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/e56228d0-66bb-4dc2-a757-38da5bf462af.svg?auto=format",
-    "downloads": 790839,
-    "trend": 23,
-    "releasedAt": "2026-12-23T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/J2MOSPYIPY72BC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   },
   {
     "name": "Quotavani",
@@ -106,17 +118,5 @@
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/5XUL5WUN6HKCSO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Razensi",
-    "description": "Build voice agents for your website and phone line",
-    "category": "AI音频",
-    "icon": "https://ph-files.imgix.net/launch-image-uploads/ecf2d14e-329e-4abc-ae13-456d6b20b304/da59c3eddd061422a325b337616684fd73dd0e59999ca2ffb165cfb9a0c1ff60.png?auto=format",
-    "downloads": 422151,
-    "trend": 70,
-    "releasedAt": "2026-12-22T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/MB3BHPAZKFMSNN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   }
 ]
