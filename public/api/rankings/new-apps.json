@@ -1,5 +1,65 @@
 [
   {
+    "name": "Pill",
+    "description": "Open-source AI workspace where each project is a hive mind",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/2fc3aac9-7095-44e0-999d-4c48e126c538.png?auto=format",
+    "downloads": 421531,
+    "trend": 98,
+    "releasedAt": "2026-12-25T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/2RXSWFVVFQ3J4F?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Resulo",
+    "description": "tailor ATS-friendly resumes for any job in minutes",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/f39c1590-3f93-47b3-bcf7-24cb6a629da3.svg?auto=format",
+    "downloads": 850497,
+    "trend": 49,
+    "releasedAt": "2026-12-25T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/LW6GJGU7VROMA7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "BrainTalk",
+    "description": "Webcam-docked AI teleprompter, invisible on screen share",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/b384dab0-56c0-4712-905c-a43e167aa52d.svg?auto=format",
+    "downloads": 469243,
+    "trend": 73,
+    "releasedAt": "2026-12-25T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/Z6UHQWIZGNKXIN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Dovo",
+    "description": "Find flatmates who match your vibe, free, in Mumbai",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/1a7435b6-a078-41f5-8cb8-354d44469291.svg?auto=format",
+    "downloads": 903501,
+    "trend": 108,
+    "releasedAt": "2026-12-25T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/B5MASP57OE6BOV?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Folio",
+    "description": "Voice notes and meeting notes that organize themselves",
+    "category": "AI音频",
+    "icon": "https://ph-files.imgix.net/c84b74f7-adcb-44b0-ab7f-e46bfbcad333.png?auto=format",
+    "downloads": 211182,
+    "trend": 88,
+    "releasedAt": "2026-12-25T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/LOYKMHTCLIHEZW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
     "name": "Whaaty",
     "description": "AI-powered WhatsApp CRM and marketing for Indian businesses",
     "category": "AI对话",
@@ -58,65 +118,5 @@
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/LLW5PFR6NVQ6FD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "ai3dmodeling.app",
-    "description": "Edit STL files and preview STEP conversions in your browser",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/9a75850c-c996-44d2-af94-b448a7e4a984.png?auto=format",
-    "downloads": 201240,
-    "trend": 109,
-    "releasedAt": "2026-12-24T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/55S4FI74KQ4TCC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Menu Price HQ",
-    "description": "Real menu prices, calories and hours for 35 US chains",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/313e6522-7e91-48c4-83a3-52c7a818a7b6.png?auto=format",
-    "downloads": 890436,
-    "trend": 66,
-    "releasedAt": "2026-12-24T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/WJSPXLHZNRVRT6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Rattle Litewait",
-    "description": "Prove your code is right, without 32 GB of RAM",
-    "category": "开发工具",
-    "icon": "https://ph-files.imgix.net/launch-image-uploads/07455b6e-d078-457b-b780-dfec27d2304b/ff34da46eb393b411cc0ecce4c283b1c295fd671fe4d650454593414d26d47e2.webp?auto=format",
-    "downloads": 1039991,
-    "trend": 103,
-    "releasedAt": "2026-12-24T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/SU5JGQD3DIUE52?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Block Al Content",
-    "description": "Hide AI Overviews in website",
-    "category": "AI写作",
-    "icon": "https://ph-files.imgix.net/24a97612-0821-4ea6-b87b-2b2345d404e4.webp?auto=format",
-    "downloads": 1034648,
-    "trend": 57,
-    "releasedAt": "2026-12-24T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/M75BMJ4KY7GM6Z?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Third Eye DMT Pen 1mL",
-    "description": "The Ultimate 1ml DMT Cart for Spiritual Exploration",
-    "category": "AI绘画",
-    "icon": "https://ph-files.imgix.net/12db79d3-a8b5-4a62-be2c-de5166655ab1.webp?auto=format",
-    "downloads": 537016,
-    "trend": 14,
-    "releasedAt": "2026-12-24T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/KHZD4XN5IOYHLD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   }
 ]
