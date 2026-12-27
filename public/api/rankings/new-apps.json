@@ -1,5 +1,53 @@
 [
   {
+    "name": "VibeGameBox",
+    "description": "Directory of AI & vibe-coded playable browser games",
+    "category": "开发工具",
+    "icon": "https://ph-files.imgix.net/5fa3768b-5c9f-45e0-a59a-ec25e24a72df.png?auto=format",
+    "downloads": 878432,
+    "trend": 80,
+    "releasedAt": "2026-12-26T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/3OPSKD3WSYYNHP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "emailsec.dev",
+    "description": "Email security monitoring MCP",
+    "category": "开发工具",
+    "icon": "https://ph-files.imgix.net/launch-image-uploads/d7dda519-e299-4fc3-8b4d-7261bf7de2b5/5e6181bd5c43786e057642a289921a37b9718eb21e78cd6700cc4a540dee3187.png?auto=format",
+    "downloads": 175993,
+    "trend": 28,
+    "releasedAt": "2026-12-26T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/WS55OW2WP2A5BI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "AlphaDesk",
+    "description": "Analyze Any US Stock with Quant AI",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/19832ef9-8636-4f44-a707-09427378c27d.svg?auto=format",
+    "downloads": 384492,
+    "trend": 48,
+    "releasedAt": "2026-12-26T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/FEI2HI6U7OL4RT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Tågradar",
+    "description": "Live map of trains in Sweden with delays and platforms",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/c1856694-cba2-42ea-89c9-22e14936246b.png?auto=format",
+    "downloads": 977392,
+    "trend": 11,
+    "releasedAt": "2026-12-26T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/AOT5XUYFRJF5HM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
     "name": "Google Flow Agent",
     "description": "Make a 60-second video with voice and music in one chat",
     "category": "AI视频",
@@ -70,53 +118,5 @@
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/PDG55QOW2FFIBB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "2027 Dev, Git & SQL Cheat-Sheet Deck",
-    "description": "Git, SQL & regex cheat sheets in one 100% offline HTML file",
-    "category": "开发工具",
-    "icon": "https://ph-files.imgix.net/4f3f123e-088e-4793-b13a-881025622343.png?auto=format",
-    "downloads": 905424,
-    "trend": 23,
-    "releasedAt": "2026-12-26T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/NPYFLMZR3AN7SS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "ThinkRail",
-    "description": "the agentic IDE that gets better every time you use it",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/daaa6802-d54b-4266-8e98-5c63e3e84aa1.png?auto=format",
-    "downloads": 668188,
-    "trend": 57,
-    "releasedAt": "2026-12-26T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/E2MMOLJUCPXTYL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "FreeAgents",
-    "description": "12 AI skills that turn ChatGPT or Claude into a specialist",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/launch-image-uploads/954c42f9-ea7c-483e-9766-e341c8424d09/9fd4308a110a3c81e547883bf79c2315becf0a10585a77c72ed8a36a06c0fc6f.png?auto=format",
-    "downloads": 144647,
-    "trend": 100,
-    "releasedAt": "2026-12-26T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/K7454RQ2LSU2KU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Pill",
-    "description": "Open-source AI workspace where each project is a hive mind",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/2fc3aac9-7095-44e0-999d-4c48e126c538.png?auto=format",
-    "downloads": 645383,
-    "trend": 53,
-    "releasedAt": "2026-12-25T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/2RXSWFVVFQ3J4F?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   }
 ]
