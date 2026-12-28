@@ -1,5 +1,89 @@
 [
   {
+    "name": "Yorimi",
+    "description": "Meet AI companions and play interactive stories",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/9c30db13-4428-4cb0-91e5-7a95e5916394.png?auto=format",
+    "downloads": 257860,
+    "trend": 19,
+    "releasedAt": "2026-12-27T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/TZXJXVZEX66HUO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "ShelfMathTools",
+    "description": "9 free retail & consignment math calculators for shop owners",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/a266014d-29bb-4564-b96c-287d62d68b91.jpeg?auto=format",
+    "downloads": 423256,
+    "trend": 103,
+    "releasedAt": "2026-12-27T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/HXH67QMHQ7UF7Z?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "ElevenLabs Voice Design v4",
+    "description": "Create realistic AI voices from a simple text description",
+    "category": "AI音频",
+    "icon": "https://ph-files.imgix.net/32a6e012-5a79-4523-aab5-a8f785693c6a.png?auto=format",
+    "downloads": 147561,
+    "trend": 62,
+    "releasedAt": "2026-12-27T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/WX75XGT7PG7A7D?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Tizmo",
+    "description": "Create Persian video ads from text with AI",
+    "category": "AI视频",
+    "icon": "https://ph-files.imgix.net/c8c78025-64b9-4bee-836c-df4399de6278.svg?auto=format",
+    "downloads": 724786,
+    "trend": 45,
+    "releasedAt": "2026-12-27T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/4BRKFQVFIXCPXO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "InvoiceKO",
+    "description": "Invoices, receipts and PDF templates for small businesses",
+    "category": "AI音频",
+    "icon": "https://ph-files.imgix.net/b9d9be25-f7c8-45e6-a75d-bacc3b021573.png?auto=format",
+    "downloads": 346802,
+    "trend": 19,
+    "releasedAt": "2026-12-27T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/UFM6V3GGN7E7AY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "NuriPop",
+    "description": "Send a photo as a paint-by-number puzzle with a hidden note",
+    "category": "AI绘画",
+    "icon": "https://ph-files.imgix.net/f0becaf4-ff1f-4064-a7db-db585f5d135a.png?auto=format",
+    "downloads": 1018420,
+    "trend": 15,
+    "releasedAt": "2026-12-27T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/X4MCJD67HZF4EV?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "CN Android Optimizer",
+    "description": "Fix imported Chinese Android phones just by chatting",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/launch-image-uploads/57b5252c-887b-4b1b-93b7-ba2f780f47bd/7d6ff3911d722a283a12ba31b1d6813fdde7e16d4a615a23d40d36a3feb14528.png?auto=format",
+    "downloads": 562650,
+    "trend": 22,
+    "releasedAt": "2026-12-27T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/A7E22HINWZWLDU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
     "name": "Risk & Return Map Blueprint",
     "description": "Beginner-friendly investing comparison maps with AI",
     "category": "AI对话",
@@ -24,18 +108,6 @@
     "url": "https://www.producthunt.com/r/S53C25DRPXRRMN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   },
   {
-    "name": "Yorimi",
-    "description": "Meet AI companions and play interactive stories",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/9c30db13-4428-4cb0-91e5-7a95e5916394.png?auto=format",
-    "downloads": 576119,
-    "trend": 89,
-    "releasedAt": "2026-12-27T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/TZXJXVZEX66HUO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
     "name": "JailbreakZone",
     "description": "2,300+ AI prompts organized by brand and exact model version",
     "category": "AI对话",
@@ -46,77 +118,5 @@
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/4E4CMFAA5VCR3A?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "The Solo-Operator AI Stack",
-    "description": "Plug-and-play AI workflows & prompt packs for solopreneurs.",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/b31adacb-82aa-4873-bf87-6e32a504a943.png?auto=format",
-    "downloads": 1096861,
-    "trend": 38,
-    "releasedAt": "2026-12-27T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/B57FZU34SH6Z4B?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Styleraé",
-    "description": "AI salon software with virtual hair try-on and consultations",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/0d3fc9c4-3ab2-43f0-aa16-5bfb65dda4e1.png?auto=format",
-    "downloads": 771994,
-    "trend": 70,
-    "releasedAt": "2026-12-27T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/PNX4Q6XBXF5L52?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "VibeGameBox",
-    "description": "Directory of AI & vibe-coded playable browser games",
-    "category": "开发工具",
-    "icon": "https://ph-files.imgix.net/5fa3768b-5c9f-45e0-a59a-ec25e24a72df.png?auto=format",
-    "downloads": 878432,
-    "trend": 80,
-    "releasedAt": "2026-12-26T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/3OPSKD3WSYYNHP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "emailsec.dev",
-    "description": "Email security monitoring MCP",
-    "category": "开发工具",
-    "icon": "https://ph-files.imgix.net/launch-image-uploads/d7dda519-e299-4fc3-8b4d-7261bf7de2b5/5e6181bd5c43786e057642a289921a37b9718eb21e78cd6700cc4a540dee3187.png?auto=format",
-    "downloads": 175993,
-    "trend": 28,
-    "releasedAt": "2026-12-26T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/WS55OW2WP2A5BI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "AlphaDesk",
-    "description": "Analyze Any US Stock with Quant AI",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/19832ef9-8636-4f44-a707-09427378c27d.svg?auto=format",
-    "downloads": 384492,
-    "trend": 48,
-    "releasedAt": "2026-12-26T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/FEI2HI6U7OL4RT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Tågradar",
-    "description": "Live map of trains in Sweden with delays and platforms",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/c1856694-cba2-42ea-89c9-22e14936246b.png?auto=format",
-    "downloads": 977392,
-    "trend": 11,
-    "releasedAt": "2026-12-26T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/AOT5XUYFRJF5HM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   }
 ]
