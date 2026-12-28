@@ -1,5 +1,65 @@
 [
   {
+    "name": "VaporChat",
+    "description": "Free anonymous random chat — texts vanish in 10 seconds",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/bab25d10-1c77-4005-9732-527f5c29b671.png?auto=format",
+    "downloads": 218820,
+    "trend": 26,
+    "releasedAt": "2026-12-28T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/KCK6FCH7XIYH3C?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Saferni",
+    "description": "AI trip planner and travel community",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/541123a0-41fb-4456-9151-076141191c7b.png?auto=format",
+    "downloads": 989987,
+    "trend": 22,
+    "releasedAt": "2026-12-28T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/KYA4REHLDSAOTZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Contralto",
+    "description": "Open-source voice control that operates your Android apps",
+    "category": "AI音频",
+    "icon": "https://ph-files.imgix.net/38586945-9275-44c6-9a06-b85454286faf.png?auto=format",
+    "downloads": 555594,
+    "trend": 63,
+    "releasedAt": "2026-12-28T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/G2U543VH3QAGVJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Relance Devis",
+    "description": "Automatic follow-ups for quotes you send by email",
+    "category": "开发工具",
+    "icon": "https://ph-files.imgix.net/91872065-4bc6-4dc2-9bc4-22b9046dec0c.png?auto=format",
+    "downloads": 654622,
+    "trend": 72,
+    "releasedAt": "2026-12-28T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/BNJOZD2YOAHIFX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Animevana",
+    "description": "Chat with ur favorite anime Characters",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/34308f74-98fc-43e7-9161-95dc966b0643.svg?auto=format",
+    "downloads": 104831,
+    "trend": 51,
+    "releasedAt": "2026-12-28T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/RZKWIEXL7CSM6O?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
     "name": "Yorimi",
     "description": "Meet AI companions and play interactive stories",
     "category": "AI对话",
@@ -58,65 +118,5 @@
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/UFM6V3GGN7E7AY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "NuriPop",
-    "description": "Send a photo as a paint-by-number puzzle with a hidden note",
-    "category": "AI绘画",
-    "icon": "https://ph-files.imgix.net/f0becaf4-ff1f-4064-a7db-db585f5d135a.png?auto=format",
-    "downloads": 1018420,
-    "trend": 15,
-    "releasedAt": "2026-12-27T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/X4MCJD67HZF4EV?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "CN Android Optimizer",
-    "description": "Fix imported Chinese Android phones just by chatting",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/launch-image-uploads/57b5252c-887b-4b1b-93b7-ba2f780f47bd/7d6ff3911d722a283a12ba31b1d6813fdde7e16d4a615a23d40d36a3feb14528.png?auto=format",
-    "downloads": 562650,
-    "trend": 22,
-    "releasedAt": "2026-12-27T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/A7E22HINWZWLDU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Risk & Return Map Blueprint",
-    "description": "Beginner-friendly investing comparison maps with AI",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/bb080f58-808a-4403-999d-d43b892844ed.jpeg?auto=format",
-    "downloads": 287350,
-    "trend": 38,
-    "releasedAt": "2026-12-27T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/TT4OHQSLW7VUF4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "HTML Cleaner of ModoSnap",
-    "description": "Your text is processed in your browser.",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/4a26c1ee-ffcc-4902-be80-8794c29c1125.png?auto=format",
-    "downloads": 314062,
-    "trend": 97,
-    "releasedAt": "2026-12-27T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/S53C25DRPXRRMN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "JailbreakZone",
-    "description": "2,300+ AI prompts organized by brand and exact model version",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/153847dc-5bfc-44e7-b9ce-95e29b6d7df0.png?auto=format",
-    "downloads": 396152,
-    "trend": 39,
-    "releasedAt": "2026-12-27T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/4E4CMFAA5VCR3A?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   }
 ]
