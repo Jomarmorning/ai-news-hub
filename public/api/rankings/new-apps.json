@@ -1,5 +1,77 @@
 [
   {
+    "name": "Acc.forsale",
+    "description": "Digital accounts & AI subscriptions, delivered instantly",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/8ffb7387-fe16-455c-885c-6246ba377a49.webp?auto=format",
+    "downloads": 322063,
+    "trend": 12,
+    "releasedAt": "2026-12-29T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/BZOQEJ2AFBHV74?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "8DoTs DoL8",
+    "description": "Profile energy use in code and AI workloads",
+    "category": "开发工具",
+    "icon": "https://ph-files.imgix.net/e04fad5e-8a56-4c6a-8ab6-74bbef61fa9a.png?auto=format",
+    "downloads": 265644,
+    "trend": 107,
+    "releasedAt": "2026-12-29T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/J53LQBUZEPB6KP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Sellecta Connect",
+    "description": "Sellecta Connect AI chatbot widget for eShop",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/0620ab7f-bd38-4571-a865-6a6a0b1e166e.png?auto=format",
+    "downloads": 143677,
+    "trend": 45,
+    "releasedAt": "2026-12-29T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/JRSDHB5ACSLXYP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Recall",
+    "description": "Local memory & mobile control for Claude Code & Antigravity",
+    "category": "开发工具",
+    "icon": "https://ph-files.imgix.net/6eea51a4-f7e6-461f-8f54-d24b1ff859a1.png?auto=format",
+    "downloads": 1019651,
+    "trend": 60,
+    "releasedAt": "2026-12-29T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/XW57BP46AIVWLW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Sigquill",
+    "description": "Free email signatures that don't break in Outlook",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/4dc02757-0330-4657-b83e-4d1a24b3a014.svg?auto=format",
+    "downloads": 732652,
+    "trend": 99,
+    "releasedAt": "2026-12-29T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/QHAW34QVFQVEAF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Smart Turnover",
+    "description": "Prove your rental's condition, down to the nail holes.",
+    "category": "AI绘画",
+    "icon": "https://ph-files.imgix.net/c0e28574-8617-4d36-85c8-7b0af424f666.png?auto=format",
+    "downloads": 322917,
+    "trend": 35,
+    "releasedAt": "2026-12-29T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/C5GPKZTJA6ULVM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
     "name": "VaporChat",
     "description": "Free anonymous random chat — texts vanish in 10 seconds",
     "category": "AI对话",
@@ -46,77 +118,5 @@
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/RZKWIEXL7CSM6O?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Relance Devis",
-    "description": "Automatic follow-ups for quotes you send by email",
-    "category": "开发工具",
-    "icon": "https://ph-files.imgix.net/91872065-4bc6-4dc2-9bc4-22b9046dec0c.png?auto=format",
-    "downloads": 654622,
-    "trend": 72,
-    "releasedAt": "2026-12-28T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/BNJOZD2YOAHIFX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Yorimi",
-    "description": "Meet AI companions and play interactive stories",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/9c30db13-4428-4cb0-91e5-7a95e5916394.png?auto=format",
-    "downloads": 257860,
-    "trend": 19,
-    "releasedAt": "2026-12-27T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/TZXJXVZEX66HUO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "ShelfMathTools",
-    "description": "9 free retail & consignment math calculators for shop owners",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/a266014d-29bb-4564-b96c-287d62d68b91.jpeg?auto=format",
-    "downloads": 423256,
-    "trend": 103,
-    "releasedAt": "2026-12-27T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/HXH67QMHQ7UF7Z?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "ElevenLabs Voice Design v4",
-    "description": "Create realistic AI voices from a simple text description",
-    "category": "AI音频",
-    "icon": "https://ph-files.imgix.net/32a6e012-5a79-4523-aab5-a8f785693c6a.png?auto=format",
-    "downloads": 147561,
-    "trend": 62,
-    "releasedAt": "2026-12-27T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/WX75XGT7PG7A7D?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Tizmo",
-    "description": "Create Persian video ads from text with AI",
-    "category": "AI视频",
-    "icon": "https://ph-files.imgix.net/c8c78025-64b9-4bee-836c-df4399de6278.svg?auto=format",
-    "downloads": 724786,
-    "trend": 45,
-    "releasedAt": "2026-12-27T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/4BRKFQVFIXCPXO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "InvoiceKO",
-    "description": "Invoices, receipts and PDF templates for small businesses",
-    "category": "AI音频",
-    "icon": "https://ph-files.imgix.net/b9d9be25-f7c8-45e6-a75d-bacc3b021573.png?auto=format",
-    "downloads": 346802,
-    "trend": 19,
-    "releasedAt": "2026-12-27T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/UFM6V3GGN7E7AY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   }
 ]
