@@ -1,5 +1,53 @@
 [
   {
+    "name": "ApplyHunt",
+    "description": "The AI agent that auto-applies the jobs for you",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/launch-image-uploads/aaa9ef76-c112-4172-bf51-9b95e0b88c31/b33d6f39af36b5bff38f8f78f34e3f2d24a82d99d8da862e7fa02199523203d5.png?auto=format",
+    "downloads": 409799,
+    "trend": 22,
+    "releasedAt": "2026-12-30T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/TFP52FQQESZ4LE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Perplz",
+    "description": "Show the expertise behind your work with AI",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/05798fbb-8f14-46a1-9b49-8a6b1ef4ef40.png?auto=format",
+    "downloads": 829830,
+    "trend": 84,
+    "releasedAt": "2026-12-30T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/RFLKFF5IJBNUWT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Call Genie",
+    "description": "Trusted home services in Dubai at your doorstep",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/5d10935d-6b82-4434-8e8a-99cd16887b4f.png?auto=format",
+    "downloads": 1059006,
+    "trend": 57,
+    "releasedAt": "2026-12-30T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/3UQGJHRJYH26KP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "CXRove",
+    "description": "24/7 AI Customer-Service Voice Agents",
+    "category": "AI音频",
+    "icon": "https://ph-files.imgix.net/72b4ec3f-4409-41b2-9acd-e6002742d2b4.svg?auto=format",
+    "downloads": 498536,
+    "trend": 21,
+    "releasedAt": "2026-12-30T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/LKE5W2SZLNAOEQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
     "name": "Acc.forsale",
     "description": "Digital accounts & AI subscriptions, delivered instantly",
     "category": "AI对话",
@@ -70,53 +118,5 @@
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/XW57BP46AIVWLW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "VaporChat",
-    "description": "Free anonymous random chat — texts vanish in 10 seconds",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/bab25d10-1c77-4005-9732-527f5c29b671.png?auto=format",
-    "downloads": 345658,
-    "trend": 81,
-    "releasedAt": "2026-12-28T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/KCK6FCH7XIYH3C?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Saferni",
-    "description": "AI trip planner and travel community",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/541123a0-41fb-4456-9151-076141191c7b.png?auto=format",
-    "downloads": 253876,
-    "trend": 88,
-    "releasedAt": "2026-12-28T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/KYA4REHLDSAOTZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Contralto",
-    "description": "Open-source voice control that operates your Android apps",
-    "category": "AI音频",
-    "icon": "https://ph-files.imgix.net/38586945-9275-44c6-9a06-b85454286faf.png?auto=format",
-    "downloads": 840824,
-    "trend": 86,
-    "releasedAt": "2026-12-28T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/G2U543VH3QAGVJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Animevana",
-    "description": "Chat with ur favorite anime Characters",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/34308f74-98fc-43e7-9161-95dc966b0643.svg?auto=format",
-    "downloads": 379818,
-    "trend": 45,
-    "releasedAt": "2026-12-28T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/RZKWIEXL7CSM6O?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   }
 ]
