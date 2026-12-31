@@ -1,5 +1,65 @@
 [
   {
+    "name": "Checkmate Coach",
+    "description": "Chess with 10 computer levels and every move explained",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/043c622b-90be-4efd-9224-e1dcb5329fe7.png?auto=format",
+    "downloads": 617940,
+    "trend": 91,
+    "releasedAt": "2026-12-31T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/FJGFNUHBSCIPJV?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "EstateMatch",
+    "description": "AI real estate platform with real deal analytics",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/d8a14943-afba-44ad-ad65-f791fc399cfb.png?auto=format",
+    "downloads": 850148,
+    "trend": 36,
+    "releasedAt": "2026-12-31T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/RRRB3GPEOGKGVF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "OptimizeWise Life",
+    "description": "AI 3-in-1 store speed, legal policy and Shopping feed audit",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/66de0720-937d-47e1-b0ef-9e2847573952.png?auto=format",
+    "downloads": 792238,
+    "trend": 78,
+    "releasedAt": "2026-12-31T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/PRBHPOCMEOLDVA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Landlord Repair Tracker",
+    "description": "Stop losing repair notes for rented houses",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/c032205b-7fcb-42aa-b2d6-ba3d8aaab53c.svg?auto=format",
+    "downloads": 397117,
+    "trend": 31,
+    "releasedAt": "2026-12-31T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/OFL7ZOOMHDZGGT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "DueClear",
+    "description": "Settle loans in India with AI for just ₹199",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/6ecabf1d-f70c-4083-af80-f90d8b496e5f.svg?auto=format",
+    "downloads": 394472,
+    "trend": 34,
+    "releasedAt": "2026-12-31T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/YTP7QYTV67O3VU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
     "name": "ApplyHunt",
     "description": "The AI agent that auto-applies the jobs for you",
     "category": "AI对话",
@@ -58,65 +118,5 @@
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/SFY22VLQA56R7T?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "goforgpt",
-    "description": "Self-service ChatGPT Plus/Pro top-up & Codex SMS for China",
-    "category": "开发工具",
-    "icon": "https://ph-files.imgix.net/launch-image-uploads/48f83836-186f-435f-91df-6b575ff2b409/b558c8a9f8102b5b90e73484b5602566e75b9b35e65d04eea6c29cf7c9f0e99f.png?auto=format",
-    "downloads": 186471,
-    "trend": 79,
-    "releasedAt": "2026-12-30T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/3NVQAIWXYAS2EU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Acc.forsale",
-    "description": "Digital accounts & AI subscriptions, delivered instantly",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/8ffb7387-fe16-455c-885c-6246ba377a49.webp?auto=format",
-    "downloads": 298385,
-    "trend": 78,
-    "releasedAt": "2026-12-29T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/BZOQEJ2AFBHV74?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "8DoTs DoL8",
-    "description": "Profile energy use in code and AI workloads",
-    "category": "开发工具",
-    "icon": "https://ph-files.imgix.net/e04fad5e-8a56-4c6a-8ab6-74bbef61fa9a.png?auto=format",
-    "downloads": 431579,
-    "trend": 33,
-    "releasedAt": "2026-12-29T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/J53LQBUZEPB6KP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Sellecta Connect",
-    "description": "Sellecta Connect AI chatbot widget for eShop",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/0620ab7f-bd38-4571-a865-6a6a0b1e166e.png?auto=format",
-    "downloads": 190890,
-    "trend": 77,
-    "releasedAt": "2026-12-29T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/JRSDHB5ACSLXYP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Sigquill",
-    "description": "Free email signatures that don't break in Outlook",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/4dc02757-0330-4657-b83e-4d1a24b3a014.svg?auto=format",
-    "downloads": 422833,
-    "trend": 36,
-    "releasedAt": "2026-12-29T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/QHAW34QVFQVEAF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   }
 ]
