@@ -1,5 +1,65 @@
 [
   {
+    "name": "Bible Note",
+    "description": "AI sermon notes and Bible study notes with transcription",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/1c5b2d08-8487-45ab-9754-c6383a7fc13d.png?auto=format",
+    "downloads": 1078560,
+    "trend": 41,
+    "releasedAt": "2027-01-02T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/J2YJHMM2OH324S?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Design to Code DZ",
+    "description": "Pick an app type, get working HTML/React code",
+    "category": "开发工具",
+    "icon": "https://ph-files.imgix.net/04530e19-e31c-409c-9b55-9af515ae1525.png?auto=format",
+    "downloads": 1014462,
+    "trend": 39,
+    "releasedAt": "2027-01-02T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/HJL3YP5PMLGRA4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "HEAR DAD LLP",
+    "description": "Industrial Drone Painting Solutions in India",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/ee30d949-9ee8-4d3a-8ab6-0f539588c110.png?auto=format",
+    "downloads": 858058,
+    "trend": 34,
+    "releasedAt": "2027-01-02T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/3DJQCPRHWB44NB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "gRPC on Cloudflare Workers",
+    "description": "Serve and stream gRPC APIs without running a container",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/launch-image-uploads/241a42a4-c2e7-4c1c-86bc-591bc94b629a/c895b40e11223dd9173d839e702c831b02b3670e2482a28c733f3624394cc406.jpeg?auto=format",
+    "downloads": 492014,
+    "trend": 39,
+    "releasedAt": "2027-01-02T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/EX5NZDPNVICXK3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
+    "name": "Monarch UI",
+    "description": "The design system for AI-era apps",
+    "category": "AI对话",
+    "icon": "https://ph-files.imgix.net/launch-image-uploads/aa51eec2-8b42-4a2e-82fd-df4736095fd8/b87a6643c460c53c98a2409f903acfb2e476efb76ef80c1f635a506eb42df02c.png?auto=format",
+    "downloads": 765183,
+    "trend": 82,
+    "releasedAt": "2027-01-02T08:01:00Z",
+    "isNew": true,
+    "source": "Product Hunt",
+    "url": "https://www.producthunt.com/r/MY5H6C4NZV7TUP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
+  },
+  {
     "name": "Keepifit",
     "description": "Free weight Training and Fitness Logbook",
     "category": "AI对话",
@@ -58,65 +118,5 @@
     "isNew": true,
     "source": "Product Hunt",
     "url": "https://www.producthunt.com/r/FNEV6GU3JZAD4M?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "The Five HR",
-    "description": "System for People and Culture in the AI era",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/e7c49134-6835-4907-a4ec-9403feb8735b.png?auto=format",
-    "downloads": 1050191,
-    "trend": 91,
-    "releasedAt": "2027-01-01T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/HQH67IFT27TUUV?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Tradeverse Academy",
-    "description": "Learn trading by doing, with an AI mentor beside you",
-    "category": "开发工具",
-    "icon": "https://ph-files.imgix.net/10c4bba5-49e6-4af8-ad4d-5ca0bd3fcba1.png?auto=format",
-    "downloads": 245697,
-    "trend": 17,
-    "releasedAt": "2027-01-01T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/O6AT4L43J7F2WF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "SYNC",
-    "description": "GROUP CHAT THAT'S ALL FUN & GAMES",
-    "category": "AI对话",
-    "icon": "https://ph-files.imgix.net/df4fb36f-cc1c-4cb4-a243-5a53fbe9daeb.avif?auto=format",
-    "downloads": 993456,
-    "trend": 35,
-    "releasedAt": "2027-01-01T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/HYRS64H5NCJYVO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "KiteLedger",
-    "description": "Turn a PDF invoice into a German e-invoice",
-    "category": "AI音频",
-    "icon": "https://ph-files.imgix.net/42f470c3-ea00-4f18-bb14-22d3c23e03e0.png?auto=format",
-    "downloads": 671984,
-    "trend": 22,
-    "releasedAt": "2027-01-01T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/5AYERJDMB5G3LR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
-  },
-  {
-    "name": "Hanout Yatkallam",
-    "description": "The shop that talks: sell by voice",
-    "category": "AI音频",
-    "icon": "https://ph-files.imgix.net/bbb78048-158b-420e-ad69-ea365a9156a0.png?auto=format",
-    "downloads": 480653,
-    "trend": 85,
-    "releasedAt": "2027-01-01T08:01:00Z",
-    "isNew": true,
-    "source": "Product Hunt",
-    "url": "https://www.producthunt.com/r/NXVWBLHKOJSPNN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+aihubfire+%28ID%3A+277693%29"
   }
 ]
